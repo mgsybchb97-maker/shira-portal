@@ -1,0 +1,2601 @@
+<!DOCTYPE html>
+<html lang="tr" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0" />
+  <title>SHIRA | Fip Supplement</title>
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 200'%3E%3Cdefs%3E%3CradialGradient id='g' cx='50%25' cy='45%25' r='55%25'%3E%3Cstop offset='0%25' stop-color='%23B86B7D'/%3E%3Cstop offset='55%25' stop-color='%237A3B4E'/%3E%3Cstop offset='100%25' stop-color='%234A2230'/%3E%3C/radialGradient%3E%3Cmask id='m'%3E%3Crect width='200' height='200' fill='white'/%3E%3Ccircle cx='100' cy='100' r='64' fill='black'/%3E%3C/mask%3E%3C/defs%3E%3Ccircle cx='100' cy='100' r='96' fill='url(%23g)' stroke='%23F3DCE2' stroke-width='3'/%3E%3Cg mask='url(%23m)' stroke='%23FBF2F5' stroke-width='0.9' stroke-opacity='0.65'%3E%3Ccircle cx='100' cy='100' r='88' fill='none'/%3E%3Ccircle cx='100' cy='100' r='76' fill='none'/%3E%3Cline x1='100' y1='4' x2='17' y2='52'/%3E%3Cline x1='100' y1='4' x2='183' y2='52'/%3E%3Cline x1='100' y1='4' x2='4' y2='100'/%3E%3Cline x1='100' y1='4' x2='196' y2='100'/%3E%3Cline x1='100' y1='196' x2='17' y2='148'/%3E%3Cline x1='100' y1='196' x2='183' y2='148'/%3E%3Cline x1='17' y1='52' x2='183' y2='148'/%3E%3Cline x1='183' y1='52' x2='17' y2='148'/%3E%3C/g%3E%3Ccircle cx='100' cy='100' r='64' fill='url(%23g)' stroke='%23FBF2F5' stroke-width='2'/%3E%3Cg stroke='%23FFFFFF' stroke-width='1.5' fill='rgba(255,255,255,0.22)'%3E%3Cpolygon points='100,48 145,74 145,126 100,152 55,126 55,74' fill='none'/%3E%3Cpolygon points='100,48 145,126 55,126' fill='none'/%3E%3Cpolygon points='100,152 145,74 55,74' fill='none'/%3E%3Ccircle cx='100' cy='100' r='13'/%3E%3Ccircle cx='100' cy='74' r='13'/%3E%3Ccircle cx='122.5' cy='87' r='13'/%3E%3Ccircle cx='122.5' cy='113' r='13'/%3E%3Ccircle cx='100' cy='126' r='13'/%3E%3Ccircle cx='77.5' cy='113' r='13'/%3E%3Ccircle cx='77.5' cy='87' r='13'/%3E%3Ccircle cx='100' cy='48' r='13'/%3E%3Ccircle cx='145' cy='74' r='13'/%3E%3Ccircle cx='145' cy='126' r='13'/%3E%3Ccircle cx='100' cy='152' r='13'/%3E%3Ccircle cx='55' cy='126' r='13'/%3E%3Ccircle cx='55' cy='74' r='13'/%3E%3C/g%3E%3C/svg%3E" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Playfair+Display:ital,wght@0,600;0,700;1,500;1,600&display=swap" rel="stylesheet" />
+
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', 'system-ui', 'sans-serif'],
+            serif: ['Playfair Display', 'Georgia', 'serif'],
+          },
+          colors: {
+            velvet: {
+              plum: '#2B1A20',
+              royal: '#7A3B4E',
+              orchid: '#B86B7D',
+              sapphire: '#5C2C3B',
+              midnight: '#9E5265',
+              pearl: '#FCF9FA',
+              silk: '#FBF2F5',
+              mist: '#F3DCE2',
+              stone: '#EFE8E4',
+            }
+          }
+        }
+      }
+    };
+  </script>
+
+  <style>
+    :root {
+      --rose-text-deep: #2B1A20;
+      --rose-plum: #5C2C3B;
+      --rose-mid: #7A3B4E;
+      --rose-soft: #B86B7D;
+      --silk-base: #FCF9FA;
+    }
+
+    html, body {
+      max-width: 100%;
+      overflow-x: hidden;
+      background-color: var(--silk-base);
+      color: var(--rose-text-deep);
+      font-family: 'Inter', sans-serif;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    /* Dekoratif katmanlar asla tıklamayı engellemez */
+    .velvet-grain::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      pointer-events: none !important;
+      opacity: 0.028;
+      background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='velvetFilter'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23velvetFilter)'/%3E%3C/svg%3E");
+      border-radius: inherit;
+      z-index: 0;
+    }
+
+    .velvet-royal-bg {
+      position: relative;
+      background:
+        radial-gradient(circle at 14% 18%, rgba(255, 255, 255, 0.98) 0%, transparent 50%),
+        radial-gradient(circle at 86% 22%, rgba(243, 220, 226, 0.82) 0%, transparent 54%),
+        radial-gradient(circle at 50% 92%, rgba(239, 232, 228, 0.88) 0%, transparent 58%),
+        linear-gradient(135deg, #FCF9FA 0%, #FBF2F5 50%, #F3DCE2 100%);
+      border: 1px solid #E5CED4;
+    }
+
+    .pearl-surface {
+      position: relative;
+      background:
+        radial-gradient(circle at 0% 0%, rgba(255, 255, 255, 0.98) 0%, rgba(252, 249, 250, 0.96) 55%, rgba(239, 232, 228, 0.95) 100%);
+      box-shadow:
+        0 18px 42px -12px rgba(43, 26, 32, 0.08),
+        0 4px 14px -2px rgba(122, 59, 78, 0.06),
+        inset 0 1px 0 0 rgba(255, 255, 255, 0.95);
+      border: 1px solid #E5CED4;
+    }
+
+    .velvet-plush-card {
+      position: relative;
+      background: linear-gradient(155deg, #FFFFFF 0%, #FCF9FA 60%, #F7EFF1 100%);
+      box-shadow:
+        0 14px 34px -10px rgba(43, 26, 32, 0.08),
+        0 2px 8px rgba(122, 59, 78, 0.05),
+        inset 0 1px 1px rgba(255, 255, 255, 1);
+      border: 1px solid #E5CED4;
+      transition: transform 0.24s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.24s ease;
+    }
+
+    .velvet-plush-card:hover {
+      transform: translateY(-2px);
+      box-shadow:
+        0 20px 44px -12px rgba(43, 26, 32, 0.13),
+        0 6px 16px rgba(122, 59, 78, 0.08),
+        inset 0 1px 1px rgba(255, 255, 255, 1);
+    }
+
+    .frosted-pearl-nav {
+      background: rgba(252, 249, 250, 0.97);
+      backdrop-filter: blur(18px);
+      -webkit-backdrop-filter: blur(18px);
+      border-bottom: 1px solid #E5CED4;
+    }
+
+    .frosted-dark-glass {
+      background: rgba(255, 255, 255, 0.93);
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+      border: 1px solid #E5CED4;
+      box-shadow:
+        0 8px 20px -6px rgba(43, 26, 32, 0.08),
+        inset 0 1px 0 rgba(255, 255, 255, 0.95);
+    }
+
+    /* Yüksek Kontrastlı Koyu Mürdüm-Gül Kuvarsı Butonlar */
+    .btn-velvet-primary {
+      background-color: #5C2C3B;
+      background-image: linear-gradient(135deg, #7A3B4E 0%, #5C2C3B 55%, #3B1C26 100%);
+      color: #FFFFFF !important;
+      box-shadow:
+        0 10px 24px -6px rgba(43, 26, 32, 0.36),
+        inset 0 1px 0 rgba(255, 255, 255, 0.24);
+      transition: all 0.22s ease;
+    }
+    .btn-velvet-primary:hover {
+      filter: brightness(1.08);
+      transform: translateY(-1px);
+    }
+    .btn-velvet-primary:active {
+      transform: scale(0.98);
+    }
+
+    .nav-pill-active {
+      background-color: #5C2C3B !important;
+      background-image: linear-gradient(135deg, #7A3B4E 0%, #5C2C3B 100%) !important;
+      color: #FFFFFF !important;
+      box-shadow: 0 6px 16px -4px rgba(43, 26, 32, 0.35);
+    }
+
+    input[type="range"].velvet-slider {
+      -webkit-appearance: none;
+      appearance: none;
+      background: #E5CED4;
+      height: 8px;
+      border-radius: 999px;
+    }
+    input[type="range"].velvet-slider::-webkit-slider-thumb {
+      -webkit-appearance: none;
+      appearance: none;
+      width: 22px;
+      height: 22px;
+      border-radius: 50%;
+      background: linear-gradient(135deg, #7A3B4E, #2B1A20);
+      border: 3px solid #FFFFFF;
+      box-shadow: 0 3px 10px rgba(43, 26, 32, 0.35);
+      cursor: pointer;
+    }
+    input[type="range"].velvet-slider::-moz-range-thumb {
+      width: 22px;
+      height: 22px;
+      border-radius: 50%;
+      background: linear-gradient(135deg, #7A3B4E, #2B1A20);
+      border: 3px solid #FFFFFF;
+      box-shadow: 0 3px 10px rgba(43, 26, 32, 0.35);
+      cursor: pointer;
+    }
+
+    .no-scrollbar::-webkit-scrollbar {
+      display: none;
+    }
+    .no-scrollbar {
+      -ms-overflow-style: none;
+      scrollbar-width: none;
+    }
+
+    @keyframes pulseRing {
+      0% { transform: scale(0.95); opacity: 0.75; }
+      70% { transform: scale(1.45); opacity: 0; }
+      100% { transform: scale(1.45); opacity: 0; }
+    }
+    .zone-pulse {
+      transform-origin: center;
+      transform-box: fill-box;
+      animation: pulseRing 2.2s infinite ease-out;
+      pointer-events: none;
+    }
+
+    .tab-panel {
+      animation: fadeSlideUp 0.25s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+    @keyframes fadeSlideUp {
+      from { opacity: 0; transform: translateY(8px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+  </style>
+</head>
+<body class="min-h-screen flex flex-col selection:bg-[#7A3B4E] selection:text-white">
+
+  <!-- ÜST GEZİNME ÇUBUĞU (HEADER) -->
+  <header class="sticky top-0 z-50 frosted-pearl-nav pointer-events-auto">
+    <div class="relative z-10 max-w-7xl mx-auto px-3 sm:px-5 py-2.5 flex items-center justify-between md:grid md:grid-cols-[1fr_auto_1fr] md:items-center gap-2">
+      <!-- Sol: Dairesel Gül Kuvarsı Metatron Logosu & Marka Adı -->
+      <div class="flex items-center justify-start min-w-0">
+        <button type="button" id="brandHomeBtn" onclick="switchTab('home')" class="flex items-center gap-2.5 text-left group focus:outline-none cursor-pointer shrink-0 pointer-events-auto">
+          <div class="w-11 h-11 sm:w-12 sm:h-12 rounded-full flex items-center justify-center shrink-0 group-hover:scale-105 transition-transform drop-shadow-sm pointer-events-none">
+          <svg class="w-full h-full pointer-events-none" viewBox="0 0 200 200" fill="none" xmlns="http://www.w3.org/2000/svg" aria-label="SHIRA FIP Supplement Amblemi">
+            <defs>
+              <radialGradient id="roseOuterDiscGrad" cx="50%" cy="45%" r="55%">
+                <stop offset="0%" stop-color="#A85B6E"/>
+                <stop offset="55%" stop-color="#7A3B4E"/>
+                <stop offset="100%" stop-color="#4A2230"/>
+              </radialGradient>
+              <radialGradient id="roseInnerDiscGrad" cx="50%" cy="45%" r="55%">
+                <stop offset="0%" stop-color="#C4788A"/>
+                <stop offset="58%" stop-color="#8A465A"/>
+                <stop offset="100%" stop-color="#582938"/>
+              </radialGradient>
+              <radialGradient id="roseGlassSphereGrad" cx="35%" cy="30%" r="70%">
+                <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.92"/>
+                <stop offset="30%" stop-color="#FCF9FA" stop-opacity="0.52"/>
+                <stop offset="70%" stop-color="#F3DCE2" stop-opacity="0.34"/>
+                <stop offset="92%" stop-color="#F8E7EC" stop-opacity="0.68"/>
+                <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0.96"/>
+              </radialGradient>
+              <radialGradient id="roseNodeFlareGrad" cx="50%" cy="50%" r="50%">
+                <stop offset="0%" stop-color="#FFFFFF" stop-opacity="1"/>
+                <stop offset="36%" stop-color="#FFF7F9" stop-opacity="0.96"/>
+                <stop offset="70%" stop-color="#F3DCE2" stop-opacity="0.55"/>
+                <stop offset="100%" stop-color="#F3DCE2" stop-opacity="0"/>
+              </radialGradient>
+              <clipPath id="roseOuterCircleClip">
+                <circle cx="100" cy="100" r="95"/>
+              </clipPath>
+              <!-- Dış halkadaki çizgilerin iç daireye (r=64) girmesini engelleyen halka maskesi -->
+              <mask id="roseOuterRingMask">
+                <rect x="0" y="0" width="200" height="200" fill="white"/>
+                <circle cx="100" cy="100" r="64" fill="black"/>
+              </mask>
+            </defs>
+
+            <!-- Dış Gül Kuvarsı Disk & Zarif Çerçeve -->
+            <circle cx="100" cy="100" r="97" fill="url(#roseOuterDiscGrad)" stroke="#D9A7B4" stroke-width="2.6"/>
+
+            <!-- Sadece Dış Halka (r=64 ile r=95 arası) İçinde Kalan 12-Noktalı 3-6-9 Radyal Geometri Ağı -->
+            <g clip-path="url(#roseOuterCircleClip)" mask="url(#roseOuterRingMask)" stroke="#FBF2F5" stroke-width="0.72" stroke-opacity="0.58">
+              <circle cx="100" cy="100" r="89"/>
+              <circle cx="100" cy="100" r="78"/>
+              <line x1="100" y1="5" x2="52.5" y2="17.7"/><line x1="100" y1="5" x2="147.5" y2="17.7"/>
+              <line x1="100" y1="5" x2="17.7" y2="52.5"/><line x1="100" y1="5" x2="182.3" y2="52.5"/>
+              <line x1="100" y1="5" x2="5" y2="100"/><line x1="100" y1="5" x2="195" y2="100"/>
+              <line x1="100" y1="5" x2="17.7" y2="147.5"/><line x1="100" y1="5" x2="182.3" y2="147.5"/>
+
+              <line x1="100" y1="195" x2="52.5" y2="182.3"/><line x1="100" y1="195" x2="147.5" y2="182.3"/>
+              <line x1="100" y1="195" x2="17.7" y2="147.5"/><line x1="100" y1="195" x2="182.3" y2="147.5"/>
+              <line x1="100" y1="195" x2="5" y2="100"/><line x1="100" y1="195" x2="195" y2="100"/>
+              <line x1="100" y1="195" x2="17.7" y2="52.5"/><line x1="100" y1="195" x2="182.3" y2="52.5"/>
+
+              <line x1="52.5" y1="17.7" x2="17.7" y2="52.5"/><line x1="52.5" y1="17.7" x2="5" y2="100"/>
+              <line x1="52.5" y1="17.7" x2="17.7" y2="147.5"/><line x1="52.5" y1="17.7" x2="52.5" y2="182.3"/>
+              <line x1="52.5" y1="17.7" x2="182.3" y2="52.5"/><line x1="52.5" y1="17.7" x2="195" y2="100"/>
+
+              <line x1="147.5" y1="17.7" x2="182.3" y2="52.5"/><line x1="147.5" y1="17.7" x2="195" y2="100"/>
+              <line x1="147.5" y1="17.7" x2="182.3" y2="147.5"/><line x1="147.5" y1="17.7" x2="147.5" y2="182.3"/>
+              <line x1="147.5" y1="17.7" x2="17.7" y2="52.5"/><line x1="147.5" y1="17.7" x2="5" y2="100"/>
+
+              <line x1="17.7" y1="52.5" x2="5" y2="100"/><line x1="17.7" y1="52.5" x2="17.7" y2="147.5"/>
+              <line x1="17.7" y1="52.5" x2="52.5" y2="182.3"/><line x1="17.7" y1="52.5" x2="195" y2="100"/>
+
+              <line x1="182.3" y1="52.5" x2="195" y2="100"/><line x1="182.3" y1="52.5" x2="182.3" y2="147.5"/>
+              <line x1="182.3" y1="52.5" x2="147.5" y2="182.3"/><line x1="182.3" y1="52.5" x2="5" y2="100"/>
+
+              <line x1="5" y1="100" x2="17.7" y2="147.5"/><line x1="5" y1="100" x2="52.5" y2="182.3"/>
+              <line x1="195" y1="100" x2="182.3" y2="147.5"/><line x1="195" y1="100" x2="147.5" y2="182.3"/>
+              <line x1="17.7" y1="147.5" x2="52.5" y2="182.3"/><line x1="182.3" y1="147.5" x2="147.5" y2="182.3"/>
+            </g>
+
+            <!-- 12 Dış Çember Parıltı Düğümü -->
+            <g fill="#FFFFFF" fill-opacity="0.9">
+              <circle cx="100" cy="5" r="2.2"/><circle cx="147.5" cy="17.7" r="2"/>
+              <circle cx="182.3" cy="52.5" r="2"/><circle cx="195" cy="100" r="2.2"/>
+              <circle cx="182.3" cy="147.5" r="2"/><circle cx="147.5" cy="182.3" r="2"/>
+              <circle cx="100" cy="195" r="2.2"/><circle cx="52.5" cy="182.3" r="2"/>
+              <circle cx="17.7" cy="147.5" r="2"/><circle cx="5" cy="100" r="2.2"/>
+              <circle cx="17.7" cy="52.5" r="2"/><circle cx="52.5" cy="17.7" r="2"/>
+            </g>
+
+            <!-- Kesin Sınırlı İç Çember (r=64) ve İç Halkası (r=54) -->
+            <circle cx="100" cy="100" r="64" fill="url(#roseInnerDiscGrad)" stroke="#FBF2F5" stroke-width="1.8"/>
+            <circle cx="100" cy="100" r="54" stroke="#FBF2F5" stroke-width="0.9" stroke-opacity="0.65"/>
+
+            <!-- İç Çember İçindeki Metatron Küpü Bağlantı Çizgileri -->
+            <g stroke="#FFFFFF" stroke-width="1.2" stroke-opacity="0.95" stroke-linecap="round">
+              <polygon points="100,48 145,74 145,126 100,152 55,126 55,74" fill="none"/>
+              <polygon points="100,74 122.5,87 122.5,113 100,126 77.5,113 77.5,87" fill="none"/>
+              <polygon points="100,48 145,126 55,126" fill="none"/>
+              <polygon points="100,152 145,74 55,74" fill="none"/>
+              <line x1="100" y1="48" x2="100" y2="152"/>
+              <line x1="55" y1="74" x2="145" y2="126"/>
+              <line x1="145" y1="74" x2="55" y2="126"/>
+              <line x1="100" y1="48" x2="122.5" y2="113"/>
+              <line x1="100" y1="48" x2="77.5" y2="113"/>
+              <line x1="100" y1="152" x2="122.5" y2="87"/>
+              <line x1="100" y1="152" x2="77.5" y2="87"/>
+              <line x1="55" y1="74" x2="122.5" y2="87"/>
+              <line x1="55" y1="74" x2="100" y2="126"/>
+              <line x1="145" y1="74" x2="77.5" y2="87"/>
+              <line x1="145" y1="74" x2="100" y2="126"/>
+              <line x1="55" y1="126" x2="122.5" y2="113"/>
+              <line x1="55" y1="126" x2="100" y2="74"/>
+              <line x1="145" y1="126" x2="77.5" y2="113"/>
+              <line x1="145" y1="126" x2="100" y2="74"/>
+            </g>
+
+            <!-- 13 Işıltılı Gül Kuvarsı Cam Küre -->
+            <g stroke="#FBF2F5" stroke-width="1.15">
+              <circle cx="100" cy="100" r="13" fill="url(#roseGlassSphereGrad)"/>
+              <circle cx="100" cy="74" r="13" fill="url(#roseGlassSphereGrad)"/>
+              <circle cx="122.5" cy="87" r="13" fill="url(#roseGlassSphereGrad)"/>
+              <circle cx="122.5" cy="113" r="13" fill="url(#roseGlassSphereGrad)"/>
+              <circle cx="100" cy="126" r="13" fill="url(#roseGlassSphereGrad)"/>
+              <circle cx="77.5" cy="113" r="13" fill="url(#roseGlassSphereGrad)"/>
+              <circle cx="77.5" cy="87" r="13" fill="url(#roseGlassSphereGrad)"/>
+              <circle cx="100" cy="48" r="13" fill="url(#roseGlassSphereGrad)"/>
+              <circle cx="145" cy="74" r="13" fill="url(#roseGlassSphereGrad)"/>
+              <circle cx="145" cy="126" r="13" fill="url(#roseGlassSphereGrad)"/>
+              <circle cx="100" cy="152" r="13" fill="url(#roseGlassSphereGrad)"/>
+              <circle cx="55" cy="126" r="13" fill="url(#roseGlassSphereGrad)"/>
+              <circle cx="55" cy="74" r="13" fill="url(#roseGlassSphereGrad)"/>
+            </g>
+
+            <!-- Küre Merkezlerinde Parlak Yıldız Parıltıları -->
+            <g>
+              <circle cx="100" cy="100" r="6.8" fill="url(#roseNodeFlareGrad)"/>
+              <circle cx="100" cy="74" r="6.2" fill="url(#roseNodeFlareGrad)"/>
+              <circle cx="122.5" cy="87" r="6.2" fill="url(#roseNodeFlareGrad)"/>
+              <circle cx="122.5" cy="113" r="6.2" fill="url(#roseNodeFlareGrad)"/>
+              <circle cx="100" cy="126" r="6.2" fill="url(#roseNodeFlareGrad)"/>
+              <circle cx="77.5" cy="113" r="6.2" fill="url(#roseNodeFlareGrad)"/>
+              <circle cx="77.5" cy="87" r="6.2" fill="url(#roseNodeFlareGrad)"/>
+              <circle cx="100" cy="48" r="6.6" fill="url(#roseNodeFlareGrad)"/>
+              <circle cx="145" cy="74" r="6.6" fill="url(#roseNodeFlareGrad)"/>
+              <circle cx="145" cy="126" r="6.6" fill="url(#roseNodeFlareGrad)"/>
+              <circle cx="100" cy="152" r="6.6" fill="url(#roseNodeFlareGrad)"/>
+              <circle cx="55" cy="126" r="6.6" fill="url(#roseNodeFlareGrad)"/>
+              <circle cx="55" cy="74" r="6.6" fill="url(#roseNodeFlareGrad)"/>
+            </g>
+          </svg>
+        </div>
+
+        <!-- SHIRA ve Altında Tam Orantılı FIP SUPPLEMENT İmzası -->
+        <div class="inline-flex flex-col items-center justify-center leading-none pointer-events-none">
+          <span class="font-serif font-extrabold text-[19px] sm:text-[22px] tracking-[0.22em] pl-[0.22em] bg-gradient-to-r from-[#2B1A20] via-[#5C2C3B] to-[#7A3B4E] bg-clip-text text-transparent">SHIRA</span>
+          <span class="text-[8px] sm:text-[9px] font-bold uppercase tracking-[0.16em] pl-[0.16em] text-[#5C2C3B] mt-1 whitespace-nowrap">FIP SUPPLEMENT</span>
+        </div>
+        </button>
+      </div>
+
+      <!-- Orta: Slogan & Alt Etiket (3 Sütunlu Grid ile Tam Geometrik Merkez) -->
+      <div class="hidden md:flex items-center justify-center px-2">
+        <div class="inline-flex flex-col items-center justify-center text-center px-4 lg:px-6 py-1.5 rounded-2xl bg-[#EFE8E4]/95 border border-[#E5CED4] shadow-xs">
+          <span class="font-serif italic text-[14px] lg:text-[16px] text-[#2B1A20] font-semibold tracking-wide leading-snug whitespace-nowrap" data-i18n="topCenterSlogan">
+            “Her Patide Umut, Her Adımda Bilim”
+          </span>
+          <span class="text-[8.5px] lg:text-[9.5px] uppercase tracking-[0.14em] pl-[0.14em] text-[#5C2C3B] font-semibold mt-0.5 whitespace-nowrap" data-i18n="topCenterTagline">
+            FIP BİLGİLENDİRME VE TOPLULUK DAYANIŞMA PORTALI
+          </span>
+        </div>
+      </div>
+
+      <!-- Sağ Aksiyonlar: TR/EN Dil Seçici & SHIRA Destek (@shirafip) -->
+      <div class="flex items-center justify-end gap-1.5 shrink-0 pointer-events-auto">
+        <button type="button" onclick="toggleLanguage()" id="langToggleBtn" aria-label="Dil Değiştir / Switch Language" class="px-2.5 py-2 rounded-xl bg-white border border-[#C7A5B0] text-[11px] sm:text-xs font-bold text-[#2B1A20] flex items-center gap-1.5 hover:border-[#5C2C3B] hover:bg-[#FBF2F5] shadow-xs transition-all cursor-pointer whitespace-nowrap">
+          <span class="w-2 h-2 rounded-full bg-gradient-to-tr from-[#7A3B4E] to-[#2B1A20]"></span>
+          <span id="langLabel">TR / EN</span>
+        </button>
+
+        <a id="headerWaSupportBtn" href="https://wa.me/905438211506" target="_blank" rel="noopener noreferrer" style="background-color:#5C2C3B;color:#FFFFFF;" class="btn-velvet-primary text-white text-[11px] sm:text-xs font-semibold px-3 sm:px-4 py-2 rounded-xl flex items-center gap-1.5 shrink-0 whitespace-nowrap shadow-md">
+          <svg class="w-3.5 h-3.5 text-[#F3DCE2] shrink-0 pointer-events-none" fill="currentColor" viewBox="0 0 24 24"><path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.77-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.299.045-.677.063-1.092-.069-.252-.08-.575-.187-.988-.365-1.739-.751-2.874-2.502-2.961-2.617-.087-.116-.708-.94-.708-1.793s.448-1.273.607-1.446c.159-.173.346-.217.462-.217l.332.006c.106.005.249-.04.39.298.144.347.491 1.2.534 1.287.043.087.072.188.014.304-.058.116-.087.188-.173.289l-.26.304c-.087.086-.177.18-.076.354.101.174.449.741.964 1.201.662.591 1.221.774 1.394.86s.274.072.376-.043c.101-.116.433-.506.549-.68.116-.173.231-.145.39-.087s1.011.477 1.184.564.289.13.332.202c.045.072.045.419-.1.824z"/></svg>
+          <span class="text-white font-bold" data-i18n="quickSupport">SHIRA Destek</span>
+        </a>
+      </div>
+    </div>
+
+    <!-- 2. Satır: 7 Sekme -->
+    <nav aria-label="Ana Menü" class="relative z-10 border-t border-[#E5CED4] bg-[#FCF9FA] px-3 py-1.5 overflow-x-auto no-scrollbar pointer-events-auto">
+      <div class="max-w-7xl mx-auto flex items-center justify-start sm:justify-center gap-1.5 sm:gap-2 w-max sm:w-full">
+        <button type="button" onclick="switchTab('home')" data-tab="home" class="tab-btn nav-pill-active px-3 sm:px-3.5 py-1.5 rounded-xl text-xs sm:text-[13px] font-semibold text-[#2B1A20] hover:text-[#7A3B4E] whitespace-nowrap transition-all cursor-pointer" data-i18n="navHome">Ana Sayfa</button>
+        <button type="button" onclick="switchTab('science')" data-tab="science" class="tab-btn px-3 sm:px-3.5 py-1.5 rounded-xl text-xs sm:text-[13px] font-semibold text-[#2B1A20] hover:text-[#7A3B4E] whitespace-nowrap transition-all cursor-pointer" data-i18n="navScience">Bilimsel Arka Plan</button>
+        <button type="button" onclick="switchTab('calculator')" data-tab="calculator" class="tab-btn px-3 sm:px-3.5 py-1.5 rounded-xl text-xs sm:text-[13px] font-semibold text-[#2B1A20] hover:text-[#7A3B4E] whitespace-nowrap transition-all cursor-pointer" data-i18n="navCalc">Doz Hesaplayıcı</button>
+        <button type="button" onclick="switchTab('guide')" data-tab="guide" class="tab-btn px-3 sm:px-3.5 py-1.5 rounded-xl text-xs sm:text-[13px] font-semibold text-[#2B1A20] hover:text-[#7A3B4E] whitespace-nowrap transition-all cursor-pointer" data-i18n="navGuide">Enjeksiyon Haritası</button>
+        <button type="button" onclick="switchTab('precautions')" data-tab="precautions" class="tab-btn px-3 sm:px-3.5 py-1.5 rounded-xl text-xs sm:text-[13px] font-semibold text-[#2B1A20] hover:text-[#7A3B4E] whitespace-nowrap transition-all cursor-pointer" data-i18n="navPrecautions">Önemli Uyarılar</button>
+        <button type="button" onclick="switchTab('faq')" data-tab="faq" class="tab-btn px-3 sm:px-3.5 py-1.5 rounded-xl text-xs sm:text-[13px] font-semibold text-[#2B1A20] hover:text-[#7A3B4E] whitespace-nowrap transition-all cursor-pointer" data-i18n="navFaq">SSS</button>
+        <button type="button" onclick="switchTab('contact')" data-tab="contact" class="tab-btn px-3 sm:px-3.5 py-1.5 rounded-xl text-xs sm:text-[13px] font-semibold text-[#2B1A20] hover:text-[#7A3B4E] whitespace-nowrap transition-all cursor-pointer" data-i18n="navContact">İletişim</button>
+      </div>
+    </nav>
+  </header>
+
+  <!-- ANA İÇERİK ALANI -->
+  <main class="relative z-10 flex-1 max-w-6xl w-full mx-auto px-4 sm:px-6 py-6 sm:py-10 pointer-events-auto">
+
+    <!-- ========================================================= -->
+    <!-- 1. SEKME: ANA SAYFA (HOME)                                -->
+    <!-- ========================================================= -->
+    <section id="panel-home" class="tab-panel space-y-8">
+      <!-- Gül Kuvarsı & Şampanya İpeği Hero Banner -->
+      <div class="velvet-royal-bg velvet-grain rounded-[2rem] p-6 sm:p-10 lg:p-12 text-[#2B1A20] shadow-xl overflow-hidden relative">
+        <!-- Hero Sağ Arka Plan Dairesel Kutsal Geometri Filigranı (pointer-events-none) -->
+        <svg class="absolute -right-10 -top-8 w-80 sm:w-[26rem] h-80 sm:h-[26rem] text-[#7A3B4E]/[0.14] pointer-events-none select-none z-0" viewBox="0 0 200 200" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <defs>
+            <mask id="heroWatermarkRingMask">
+              <rect x="0" y="0" width="200" height="200" fill="white"/>
+              <circle cx="100" cy="100" r="64" fill="black"/>
+            </mask>
+          </defs>
+          <circle cx="100" cy="100" r="96" stroke="currentColor" stroke-width="2"/>
+          <g mask="url(#heroWatermarkRingMask)" stroke="currentColor" stroke-width="0.8" opacity="0.72">
+            <circle cx="100" cy="100" r="89"/>
+            <circle cx="100" cy="100" r="78"/>
+            <line x1="100" y1="5" x2="17.7" y2="52.5"/>
+            <line x1="100" y1="5" x2="182.3" y2="52.5"/>
+            <line x1="100" y1="5" x2="5" y2="100"/>
+            <line x1="100" y1="5" x2="195" y2="100"/>
+            <line x1="100" y1="195" x2="17.7" y2="147.5"/>
+            <line x1="100" y1="195" x2="182.3" y2="147.5"/>
+            <line x1="17.7" y1="52.5" x2="182.3" y2="147.5"/>
+            <line x1="182.3" y1="52.5" x2="17.7" y2="147.5"/>
+          </g>
+          <circle cx="100" cy="100" r="64" stroke="currentColor" stroke-width="1.6"/>
+          <circle cx="100" cy="100" r="54" stroke="currentColor" stroke-width="0.9"/>
+          <g stroke="currentColor" stroke-width="1.15">
+            <polygon points="100,48 145,74 145,126 100,152 55,126 55,74"/>
+            <polygon points="100,48 145,126 55,126"/>
+            <polygon points="100,152 145,74 55,74"/>
+            <line x1="100" y1="48" x2="100" y2="152"/>
+            <line x1="55" y1="74" x2="145" y2="126"/>
+            <line x1="145" y1="74" x2="55" y2="126"/>
+            <circle cx="100" cy="100" r="13"/>
+            <circle cx="100" cy="74" r="13"/>
+            <circle cx="122.5" cy="87" r="13"/>
+            <circle cx="122.5" cy="113" r="13"/>
+            <circle cx="100" cy="126" r="13"/>
+            <circle cx="77.5" cy="113" r="13"/>
+            <circle cx="77.5" cy="87" r="13"/>
+            <circle cx="100" cy="48" r="13"/>
+            <circle cx="145" cy="74" r="13"/>
+            <circle cx="145" cy="126" r="13"/>
+            <circle cx="100" cy="152" r="13"/>
+            <circle cx="55" cy="126" r="13"/>
+            <circle cx="55" cy="74" r="13"/>
+          </g>
+        </svg>
+
+        <div class="relative z-10 grid grid-cols-1 lg:grid-cols-12 gap-8 items-center pointer-events-auto">
+          <!-- Sol Kolon: Rozet, Başlık, Açıklama ve Aksiyon Butonları -->
+          <div class="lg:col-span-7 space-y-5">
+            <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white border border-[#E5CED4] shadow-xs text-xs font-semibold text-[#5C2C3B]">
+              <span class="w-2 h-2 rounded-full bg-[#7A3B4E] animate-pulse"></span>
+              <span data-i18n="heroBadge">Bilimsel Bilgilendirme & Topluluk Dayanışma Portalı</span>
+            </div>
+
+            <h1 class="font-serif text-2xl sm:text-3xl lg:text-[33px] xl:text-[38px] font-bold tracking-tight text-[#2B1A20] flex flex-col gap-3 sm:gap-4" data-i18n="heroTitle">
+              <span class="block leading-[1.2]">Bilimin Işığında</span>
+              <span class="block leading-[1.2] sm:whitespace-nowrap">Şefkatle İyileşen Canlar İçin</span>
+            </h1>
+
+            <p class="text-sm sm:text-base text-[#523541] leading-relaxed max-w-2xl" data-i18n="heroDesc">
+              FIP (Feline Infectious Peritonitis) teşhisi konulan patili dostlarımız için güncel veteriner literatürüne dayalı 84 günlük protokol rehberi, hassas doz hesaplayıcı ve 7/24 topluluk dayanışması.
+            </p>
+
+            <div class="flex flex-wrap items-center gap-3 pt-2">
+              <button type="button" onclick="switchTab('calculator')" style="background-color:#5C2C3B;color:#FFFFFF;" class="px-5 py-3.5 rounded-2xl btn-velvet-primary text-white font-bold text-sm shadow-lg transition-all flex items-center gap-2 cursor-pointer">
+                <svg class="w-4 h-4 text-[#F3DCE2]" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9 7h6m0 10v-3m-3 3h.01M9 17h.01M9 14h.01M12 14h.01M15 11h.01M12 11h.01M9 11h.01M7 21h10a2 2 0 002-2V5a2 2 0 00-2-2H7a2 2 0 00-2 2v14a2 2 0 002 2z"/></svg>
+                <span class="text-white font-bold" data-i18n="heroCtaCalc">Doz Hesaplayıcıyı Aç</span>
+              </button>
+
+              <button type="button" onclick="switchTab('science')" class="px-5 py-3.5 rounded-2xl bg-white border border-[#C7A5B0] text-[#2B1A20] font-bold text-sm shadow-sm hover:bg-[#EFE8E4] transition-all flex items-center gap-2 cursor-pointer">
+                <span data-i18n="heroCtaScience">Bilimsel Arka Planı İncele</span>
+                <svg class="w-4 h-4 text-[#5C2C3B]" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7"/></svg>
+              </button>
+            </div>
+          </div>
+
+          <!-- Sağ Kolon: Standart Protokol Özeti Cam Kutusu -->
+          <div class="lg:col-span-5">
+            <div class="frosted-dark-glass rounded-3xl p-5 sm:p-6 space-y-4">
+              <div class="flex items-center justify-between border-b border-[#E5CED4] pb-3">
+                <span class="text-xs uppercase tracking-wider text-[#5C2C3B] font-bold" data-i18n="protoOverview">STANDART PROTOKOL ÖZETİ</span>
+                <span class="px-2.5 py-1 rounded-lg bg-[#FBF2F5] border border-[#D4B3BD] text-xs font-bold text-[#5C2C3B]" data-i18n="protoDuration">84 Gün / 12 Hafta</span>
+              </div>
+
+              <div class="grid grid-cols-3 gap-2.5 text-center">
+                <div class="rounded-2xl bg-[#FCF9FA] border border-[#E5CED4] p-3">
+                  <div class="text-lg sm:text-xl font-bold text-[#2B1A20]">8 <span class="text-xs font-semibold text-[#7A3B4E]">mg/kg</span></div>
+                  <div class="text-[11px] font-medium text-[#5C3D49] mt-0.5" data-i18n="wetFormShort">Islak Form</div>
+                </div>
+                <div class="rounded-2xl bg-[#EFE8E4]/85 border border-[#E5CED4] p-3">
+                  <div class="text-lg sm:text-xl font-bold text-[#2B1A20]">10 <span class="text-xs font-semibold text-[#7A3B4E]">mg/kg</span></div>
+                  <div class="text-[11px] font-medium text-[#5C3D49] mt-0.5" data-i18n="dryFormShort">Kuru Form</div>
+                </div>
+                <div class="rounded-2xl bg-[#F3DCE2]/80 border border-[#D4B3BD] p-3">
+                  <div class="text-lg sm:text-xl font-bold text-[#2B1A20]">12 <span class="text-xs font-semibold text-[#5C2C3B]">mg/kg</span></div>
+                  <div class="text-[11px] font-medium text-[#5C3D49] mt-0.5" data-i18n="neuroFormShort">Nöro / Oküler</div>
+                </div>
+              </div>
+
+              <p class="text-xs text-[#5C3D49] leading-relaxed" data-i18n="protoNote">
+                * Her kediye özel klinik tablo, kan değerleri (A/G oranı, globulin, hematokrit) ve veteriner hekim değerlendirmesi esastır.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Hızlı Erişim Kartları (4 Sütunlu Yatay Izgara) -->
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5">
+        <div onclick="switchTab('calculator')" role="button" tabindex="0" class="velvet-plush-card rounded-3xl p-6 cursor-pointer group">
+          <div style="background-color:#5C2C3B;color:#FFFFFF;" class="w-11 h-11 rounded-2xl bg-gradient-to-br from-[#7A3B4E] to-[#2B1A20] text-white flex items-center justify-center mb-4 shadow-md group-hover:scale-105 transition-transform">
+            <svg class="w-5 h-5 text-white" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M3 6l3 1m0 0l-3 9a5.002 5.002 0 006.001 0M6 7l3 9M6 7l6-2m6 2l3-1m-3 1l-3 9a5.002 5.002 0 006.001 0M18 7l3 9m-3-9l-6-2m0-2v2m0 16V5m0 16H9m3 0h3"/></svg>
+          </div>
+          <h3 class="font-bold text-base text-[#2B1A20] mb-1.5" data-i18n="card2Title">Flakon & Oral Tablet</h3>
+          <p class="text-xs sm:text-sm text-[#5C3D49] leading-relaxed" data-i18n="card2Desc">20 mg/ml (7 ml) Flakon ve 35 mg (45 Tablet) kutular için 84 günlük hassas planlama ve PNG doz kartı.</p>
+        </div>
+
+        <div onclick="switchTab('science')" role="button" tabindex="0" class="velvet-plush-card rounded-3xl p-6 cursor-pointer group">
+          <div style="background-color:#7A3B4E;color:#FFFFFF;" class="w-11 h-11 rounded-2xl bg-gradient-to-br from-[#5C2C3B] to-[#7A3B4E] text-white flex items-center justify-center mb-4 shadow-md group-hover:scale-105 transition-transform">
+            <svg class="w-5 h-5 text-white" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M19.428 15.428a2 2 0 00-1.022-.547l-2.387-.477a6 6 0 00-3.86.517l-.318.158a6 6 0 01-3.86.517L6.05 15.21a2 2 0 00-1.806.547M8 4h8l-1 1v5.172a2 2 0 00.586 1.414l5 5c1.26 1.26.367 3.414-1.415 3.414H4.828c-1.782 0-2.674-2.154-1.414-3.414l5-5A2 2 0 009 10.172V5L8 4z"/></svg>
+          </div>
+          <h3 class="font-bold text-base text-[#2B1A20] mb-1.5" data-i18n="card1Title">110+ Yayın & Bilimsel Temel</h3>
+          <p class="text-xs sm:text-sm text-[#5C3D49] leading-relaxed" data-i18n="card1Desc">GS-441524 ve EIDD-2801 üzerine hakemli veteriner çalışmaları ve akademik makale bağlantıları.</p>
+        </div>
+
+        <div onclick="switchTab('precautions')" role="button" tabindex="0" class="velvet-plush-card rounded-3xl p-6 cursor-pointer group">
+          <div style="background-color:#2B1A20;color:#FFFFFF;" class="w-11 h-11 rounded-2xl bg-gradient-to-br from-[#2B1A20] to-[#9E5265] text-white flex items-center justify-center mb-4 shadow-md group-hover:scale-105 transition-transform">
+            <svg class="w-5 h-5 text-white" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M12 9v2m0 4h.01m-6.938 4h13.856c1.54 0 2.502-1.667 1.732-3L13.732 4c-.77-1.333-2.694-1.333-3.464 0L3.34 16c-.77 1.333.192 3 1.732 3z"/></svg>
+          </div>
+          <h3 class="font-bold text-base text-[#2B1A20] mb-1.5" data-i18n="cardPrecTitle">Dikkat Edilmesi Gerekenler</h3>
+          <p class="text-xs sm:text-sm text-[#5C3D49] leading-relaxed" data-i18n="cardPrecDesc">Birlikte kullanılmaması önerilen ilaç grupları ve süreçte kaçınılması gereken uygulamalar.</p>
+        </div>
+
+        <div onclick="switchTab('contact')" role="button" tabindex="0" class="velvet-plush-card rounded-3xl p-6 cursor-pointer group">
+          <div style="background-color:#5C2C3B;color:#FFFFFF;" class="w-11 h-11 rounded-2xl bg-gradient-to-br from-[#9E5265] to-[#5C2C3B] text-white flex items-center justify-center mb-4 shadow-md group-hover:scale-105 transition-transform">
+            <svg class="w-5 h-5 text-white" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z"/></svg>
+          </div>
+          <h3 class="font-bold text-base text-[#2B1A20] mb-1.5" data-i18n="card3Title">Topluluk Dayanışma Ağı</h3>
+          <p class="text-xs sm:text-sm text-[#5C3D49] leading-relaxed" data-i18n="card3Desc">Deneyimli gönüllüler ve hızlı WhatsApp desteği ile bilimsel bilgilendirme ve protokol takibi.</p>
+        </div>
+      </div>
+
+      <!-- 84 Günlük Tedavi Zaman Çizelgesi -->
+      <div class="pearl-surface rounded-[2rem] p-6 sm:p-8 space-y-5">
+        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2">
+          <div>
+            <span class="text-xs font-bold uppercase tracking-widest text-[#7A3B4E]" data-i18n="timelineTag">12 Haftalık Yol Haritası</span>
+            <h3 class="font-serif text-xl sm:text-2xl font-bold text-[#2B1A20] mt-0.5" data-i18n="timelineTitle">84 Günlük Protokol ve Gözlem Aşamaları</h3>
+          </div>
+          <span class="px-3 py-1 rounded-full bg-[#FBF2F5] text-[#5C2C3B] text-xs font-bold border border-[#D4B3BD] w-fit" data-i18n="timelineBadge">12 Hafta Protokol + 12 Hafta Gözlem</span>
+        </div>
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
+          <div class="velvet-plush-card rounded-2xl p-5 space-y-2">
+            <div style="background-color:#7A3B4E;color:#FFFFFF;" class="inline-flex items-center px-2.5 py-1 rounded-lg bg-[#7A3B4E] text-white text-xs font-bold" data-i18n="week14Badge">1 – 4. Haftalar</div>
+            <h4 class="font-bold text-base text-[#2B1A20]" data-i18n="week14Title">Klinik Stabilizasyon</h4>
+            <p class="text-xs sm:text-sm text-[#5C3D49] leading-relaxed" data-i18n="week14Desc">Ateşin düşmesi, iştahın geri dönmesi ve efüzyonlu vakalarda karın/göğüs sıvısının gerilemeye başlaması izlenir. 4. hafta sonunda ilk kontrol kan tahlili yapılır.</p>
+          </div>
+          <div class="velvet-plush-card rounded-2xl p-5 space-y-2">
+            <div style="background-color:#5C2C3B;color:#FFFFFF;" class="inline-flex items-center px-2.5 py-1 rounded-lg bg-[#5C2C3B] text-white text-xs font-bold" data-i18n="week58Badge">5 – 8. Haftalar</div>
+            <h4 class="font-bold text-base text-[#2B1A20]" data-i18n="week58Title">Bağışıklık Toparlanması</h4>
+            <p class="text-xs sm:text-sm text-[#5C3D49] leading-relaxed" data-i18n="week58Desc">Haftalık tartımlarla artan kiloya göre doz güncellenir. 8. hafta tahlillerinde Albümin/Globulin (A/G) oranının yükselmesi ve aneminin düzelmesi hedeflenir.</p>
+          </div>
+          <div class="velvet-plush-card rounded-2xl p-5 space-y-2">
+            <div style="background-color:#2B1A20;color:#FFFFFF;" class="inline-flex items-center px-2.5 py-1 rounded-lg bg-[#2B1A20] text-white text-xs font-bold" data-i18n="week912Badge">9 – 12. Haftalar</div>
+            <h4 class="font-bold text-base text-[#2B1A20]" data-i18n="week912Title">Tam Baskılama & Gözlem</h4>
+            <p class="text-xs sm:text-sm text-[#5C3D49] leading-relaxed" data-i18n="week912Desc">84. gün final hemogram ve biyokimya değerlerinin referans aralıklara oturmasıyla uygulama tamamlanır ve 84 günlük ilaçsız gözlem süreci başlar.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========================================================= -->
+    <!-- 2. SEKME: BİLİMSEL ARKA PLAN (SCIENTIFIC BACKGROUND)      -->
+    <!-- ========================================================= -->
+    <section id="panel-science" class="tab-panel hidden space-y-6">
+      <div class="pearl-surface rounded-[2rem] p-6 sm:p-8 space-y-6">
+        <div class="space-y-2">
+          <span class="text-xs font-bold uppercase tracking-widest text-[#7A3B4E]" data-i18n="sciTag">Moleküler Mekanizma & Hakemli Literatür</span>
+          <h2 class="font-serif text-2xl sm:text-3xl font-bold text-[#2B1A20]" data-i18n="sciTitle">GS-441524 ve EIDD-2801 (Molnupiravir) Bilimsel Temeli</h2>
+          <p class="text-sm text-[#5C3D49] leading-relaxed" data-i18n="sciIntro">
+            Feline Infectious Peritonitis (FIP), kedi koronavirüsünün (FCoV) makrofajlar içinde çoğalabilme yeteneği kazanacak şekilde mutasyona uğramasıyla gelişen sistemik bir hastalıktır. Günümüz veteriner literatüründe iki ana nükleozid analogu grubu öne çıkmaktadır: viral RNA zincir sonlandırıcı mekanizmayla çalışan GS-441524 ve viral RNA mutagenezi (error catastrophe) yoluyla etki gösteren EIDD-2801 (Molnupiravir).
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-5">
+          <!-- GS-441524 Kartı -->
+          <div class="velvet-plush-card rounded-3xl p-6 space-y-3.5">
+            <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-[#FBF2F5] text-[#5C2C3B] text-xs font-bold border border-[#D4B3BD]">
+              <span class="w-2 h-2 rounded-full bg-[#7A3B4E]"></span>
+              <span data-i18n="gsMechBadge">Adenozin Nükleozid Analogu</span>
+            </div>
+            <h3 class="font-serif text-xl font-bold text-[#2B1A20]" data-i18n="gsCardTitle">GS-441524: Zincir Sonlandırma (RdRp İnhibisyonu)</h3>
+            <p class="text-xs sm:text-sm text-[#5C3D49] leading-relaxed" data-i18n="gsCardDesc">
+              UC Davis'ten Dr. Niels C. Pedersen ve ekibinin öncü çalışmalarıyla literatüre kazandırılan GS-441524, hücre içinde aktif trifosfat formuna dönüşerek viral RNA bağımlı RNA polimeraz (RdRp) enzimini hedefler ve viral RNA zincir uzamasını erken sonlandırır.
+            </p>
+            <ul class="space-y-2 text-xs text-[#523541] pt-1">
+              <li class="flex items-start gap-2">
+                <span class="text-[#7A3B4E] font-bold mt-0.5">•</span>
+                <span data-i18n="gsBullet1">84 Günlük Standart Döngü: 12 haftalık kesintisiz protokol bağışıklık sisteminin virüsü tamamen baskılamasını sağlar.</span>
+              </li>
+              <li class="flex items-start gap-2">
+                <span class="text-[#7A3B4E] font-bold mt-0.5">•</span>
+                <span data-i18n="gsBullet2">Bariyer Geçişi: Nörolojik ve oküler vakalarda 10–12 mg/kg düzeyinde kan-beyin ve kan-göz bariyerini aşar.</span>
+              </li>
+            </ul>
+          </div>
+
+          <!-- EIDD-2801 Kartı -->
+          <div class="velvet-plush-card rounded-3xl p-6 space-y-3.5">
+            <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-[#EFE8E4] text-[#5C2C3B] text-xs font-bold border border-[#E5CED4]">
+              <span class="w-2 h-2 rounded-full bg-[#5C2C3B]"></span>
+              <span data-i18n="eiddMechBadge">Ribonükleozid Analogu • Aktif Metabolit: EIDD-1931</span>
+            </div>
+            <h3 class="font-serif text-xl font-bold text-[#2B1A20]" data-i18n="eiddCardTitle">EIDD-2801: Viral Hata Felaketi (RNA Mutagenezi)</h3>
+            <p class="text-xs sm:text-sm text-[#5C3D49] leading-relaxed" data-i18n="eiddCardDesc">
+              Oral alım sonrası hızla aktif metaboliti EIDD-1931'e (β-D-N4-hidroksisitidin) dönüşen EIDD-2801, viral RNA kopyalanması sırasında sitidin veya üridin gibi eşleşerek virüs genomunda biriken kopyalama hataları (error catastrophe) oluşturur ve virüsün canlılığını ortadan kaldırır.
+            </p>
+            <ul class="space-y-2 text-xs text-[#523541] pt-1">
+              <li class="flex items-start gap-2">
+                <span class="text-[#5C2C3B] font-bold mt-0.5">•</span>
+                <span data-i18n="eiddBullet1">Kurtarma (Rescue) & Birincil Protokol: GS-441524 sonrası nüks eden veya direnç geliştiren vakalarda yüksek başarıyla kullanılır.</span>
+              </li>
+              <li class="flex items-start gap-2">
+                <span class="text-[#5C2C3B] font-bold mt-0.5">•</span>
+                <span data-i18n="eiddBullet2">Yüksek Oral Biyoyararlanım: Sindirim sisteminden etkin emilim göstererek enjeksiyon stresini ortadan kaldırır.</span>
+              </li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- Hakemli Bilimsel Makaleler & Doğrudan DOI Linkleri -->
+        <div class="pt-2 space-y-5">
+          <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-2 border-b border-[#E5CED4] pb-3">
+            <div>
+              <span class="text-xs font-bold uppercase tracking-widest text-[#7A3B4E]" data-i18n="litTag">Doğrudan Akademik Kaynaklar</span>
+              <h3 class="font-serif text-xl sm:text-2xl font-bold text-[#2B1A20] mt-0.5" data-i18n="litTitle">GS-441524 ve EIDD-2801 Hakkındaki Bilimsel Makaleler</h3>
+            </div>
+            <span class="text-xs text-[#7B5A66]" data-i18n="litHint">Makaleleri incelemek için bağlantılara tıklayın</span>
+          </div>
+
+          <div class="grid grid-cols-1 lg:grid-cols-2 gap-6">
+            <!-- GS-441524 Makaleleri -->
+            <div class="space-y-3">
+              <div class="flex items-center gap-2 text-xs font-bold uppercase tracking-wider text-[#7A3B4E]">
+                <span class="w-2 h-2 rounded-full bg-[#7A3B4E] shrink-0"></span>
+                <span data-i18n="gsPapersHeader">GS-441524 Klinik & Preklinik Çalışmaları</span>
+              </div>
+
+              <a href="https://doi.org/10.1177/1098612X19825701" target="_blank" rel="noopener noreferrer" class="block velvet-plush-card rounded-2xl p-4 hover:border-[#7A3B4E] transition-all group">
+                <div class="flex items-start justify-between gap-3">
+                  <div class="space-y-1">
+                    <div class="text-[11px] font-bold text-[#7A3B4E]">Dr. Niels C. Pedersen et al. (2019) • JFMS • DOI: 10.1177/1098612X19825701</div>
+                    <h4 class="font-bold text-xs sm:text-sm text-[#2B1A20] group-hover:text-[#7A3B4E] transition-colors">
+                      Efficacy and safety of the nucleoside analog GS-441524 for treatment of cats with naturally occurring feline infectious peritonitis
+                    </h4>
+                    <p class="text-xs text-[#5C3D49] leading-relaxed" data-i18n="paperGs1Note">
+                      Doğal yollarla FIP gelişen kedilerde GS-441524'ün etkinliğini, güvenliğini ve 84 günlük protokol temelini ortaya koyan ilk kapsamlı UC Davis saha çalışması.
+                    </p>
+                  </div>
+                  <span class="shrink-0 px-2.5 py-1 rounded-lg bg-[#FBF2F5] border border-[#D4B3BD] text-[#5C2C3B] text-[11px] font-bold group-hover:bg-[#5C2C3B] group-hover:text-white transition-colors" data-i18n="readPaperBtn">Makaleyi Aç ↗</span>
+                </div>
+              </a>
+
+              <a href="https://doi.org/10.1016/j.vetmic.2018.04.026" target="_blank" rel="noopener noreferrer" class="block velvet-plush-card rounded-2xl p-4 hover:border-[#7A3B4E] transition-all group">
+                <div class="flex items-start justify-between gap-3">
+                  <div class="space-y-1">
+                    <div class="text-[11px] font-bold text-[#7A3B4E]">Murphy et al. (2018) • Veterinary Microbiology • DOI: 10.1016/j.vetmic.2018.04.026</div>
+                    <h4 class="font-bold text-xs sm:text-sm text-[#2B1A20] group-hover:text-[#7A3B4E] transition-colors">
+                      The nucleoside analog GS-441524 strongly inhibits feline infectious peritonitis (FIP) virus in tissue culture and experimental cat infection studies
+                    </h4>
+                    <p class="text-xs text-[#5C3D49] leading-relaxed" data-i18n="paperGs2Note">
+                      GS-441524'ün kedi makrofaj kültürlerinde ve deneysel FIP enfeksiyon modellerinde viral replikasyonu durdurma mekanizmasını kanıtlayan temel mikrobiyoloji çalışması.
+                    </p>
+                  </div>
+                  <span class="shrink-0 px-2.5 py-1 rounded-lg bg-[#FBF2F5] border border-[#D4B3BD] text-[#5C2C3B] text-[11px] font-bold group-hover:bg-[#5C2C3B] group-hover:text-white transition-colors" data-i18n="readPaperBtn">Makaleyi Aç ↗</span>
+                </div>
+              </a>
+
+              <a href="https://doi.org/10.1111/jvim.15780" target="_blank" rel="noopener noreferrer" class="block velvet-plush-card rounded-2xl p-4 hover:border-[#7A3B4E] transition-all group">
+                <div class="flex items-start justify-between gap-3">
+                  <div class="space-y-1">
+                    <div class="text-[11px] font-bold text-[#7A3B4E]">Dickinson et al. (2020) • JVIM • DOI: 10.1111/jvim.15780</div>
+                    <h4 class="font-bold text-xs sm:text-sm text-[#2B1A20] group-hover:text-[#7A3B4E] transition-colors">
+                      Antiviral treatment using the adenosine nucleoside analogue GS-441524 in cats with clinically diagnosed neurological feline infectious peritonitis
+                    </h4>
+                    <p class="text-xs text-[#5C3D49] leading-relaxed" data-i18n="paperGs3Note">
+                      Nörolojik ve oküler tutulumlu FIP vakalarında yüksek doz GS-441524 uygulamasının kan-beyin bariyeri geçişini ve uzun dönem klinik başarısını değerlendiren çalışma.
+                    </p>
+                  </div>
+                  <span class="shrink-0 px-2.5 py-1 rounded-lg bg-[#FBF2F5] border border-[#D4B3BD] text-[#5C2C3B] text-[11px] font-bold group-hover:bg-[#5C2C3B] group-hover:text-white transition-colors" data-i18n="readPaperBtn">Makaleyi Aç ↗</span>
+                </div>
+              </a>
+            </div>
+
+            <!-- EIDD-2801 Makaleleri -->
+            <div class="space-y-3">
+              <div class="flex items-center gap-2 text-xs font-bold uppercase tracking-wider text-[#5C2C3B]">
+                <span class="w-2 h-2 rounded-full bg-[#5C2C3B] shrink-0"></span>
+                <span data-i18n="eiddPapersHeader">EIDD-2801 (Molnupiravir / EIDD-1931) Klinik Çalışmaları</span>
+              </div>
+
+              <a href="https://pubmed.ncbi.nlm.nih.gov/37551843/" target="_blank" rel="noopener noreferrer" class="block velvet-plush-card rounded-2xl p-4 hover:border-[#5C2C3B] transition-all group">
+                <div class="flex items-start justify-between gap-3">
+                  <div class="space-y-1">
+                    <div class="text-[11px] font-bold text-[#5C2C3B]">PubMed Indexed Clinical Study • PMID: 37551843</div>
+                    <h4 class="font-bold text-xs sm:text-sm text-[#2B1A20] group-hover:text-[#5C2C3B] transition-colors">
+                      Oral Molnupiravir (EIDD-2801) Clinical Efficacy and Safety in Cats with Feline Infectious Peritonitis
+                    </h4>
+                    <p class="text-xs text-[#5C3D49] leading-relaxed" data-i18n="paperEidd1Note">
+                      Doğal yollarla FIP gelişen kedilerde oral EIDD-2801 (Molnupiravir) tedavisinin klinik etkinliğini, dozaj protokolünü ve güvenlik profilini değerlendiren hakemli klinik araştırma.
+                    </p>
+                  </div>
+                  <span class="shrink-0 px-2.5 py-1 rounded-lg bg-[#FBF2F5] border border-[#D4B3BD] text-[#5C2C3B] text-[11px] font-bold group-hover:bg-[#5C2C3B] group-hover:text-white transition-colors" data-i18n="readPaperBtn">Makaleyi Aç ↗</span>
+                </div>
+              </a>
+
+              <a href="https://onlinelibrary.wiley.com/doi/10.1111/jvim.16832" target="_blank" rel="noopener noreferrer" class="block velvet-plush-card rounded-2xl p-4 hover:border-[#5C2C3B] transition-all group">
+                <div class="flex items-start justify-between gap-3">
+                  <div class="space-y-1">
+                    <div class="text-[11px] font-bold text-[#5C2C3B]">Journal of Veterinary Internal Medicine (JVIM) • DOI: 10.1111/jvim.16832</div>
+                    <h4 class="font-bold text-xs sm:text-sm text-[#2B1A20] group-hover:text-[#5C2C3B] transition-colors">
+                      Treatment of Cats with Feline Infectious Peritonitis Using Oral Molnupiravir
+                    </h4>
+                    <p class="text-xs text-[#5C3D49] leading-relaxed" data-i18n="paperEidd2Note">
+                      FIP teşhisi konulan kedilerde oral Molnupiravir protokolünün remisyon oranlarını, hematolojik iyileşme parametrelerini ve tedavi yanıtını inceleyen klinik çalışma.
+                    </p>
+                  </div>
+                  <span class="shrink-0 px-2.5 py-1 rounded-lg bg-[#FBF2F5] border border-[#D4B3BD] text-[#5C2C3B] text-[11px] font-bold group-hover:bg-[#5C2C3B] group-hover:text-white transition-colors" data-i18n="readPaperBtn">Makaleyi Aç ↗</span>
+                </div>
+              </a>
+
+              <a href="https://fipcatsaustralia.org.au/wp-content/uploads/2025/04/Treatment-of-feline-infectious-peritonitis-in-cats-with-molnupiravir.pdf" target="_blank" rel="noopener noreferrer" class="block velvet-plush-card rounded-2xl p-4 hover:border-[#5C2C3B] transition-all group">
+                <div class="flex items-start justify-between gap-3">
+                  <div class="space-y-1">
+                    <div class="text-[11px] font-bold text-[#5C2C3B]">FIP Cats Australia • Clinical Protocol & Case Review (PDF)</div>
+                    <h4 class="font-bold text-xs sm:text-sm text-[#2B1A20] group-hover:text-[#5C2C3B] transition-colors">
+                      Treatment of Feline Infectious Peritonitis in Cats with Molnupiravir
+                    </h4>
+                    <p class="text-xs text-[#5C3D49] leading-relaxed" data-i18n="paperEidd3Note">
+                      Kedi FIP tedavisinde oral EIDD-2801 (Molnupiravir) kullanımına ilişkin saha verilerini, doz uygulamalarını ve klinik takip bulgularını derleyen kapsamlı rapor.
+                    </p>
+                  </div>
+                  <span class="shrink-0 px-2.5 py-1 rounded-lg bg-[#FBF2F5] border border-[#D4B3BD] text-[#5C2C3B] text-[11px] font-bold group-hover:bg-[#5C2C3B] group-hover:text-white transition-colors" data-i18n="readPaperBtn">Makaleyi Aç ↗</span>
+                </div>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========================================================= -->
+    <!-- 3. SEKME: DOZ HESAPLAYICI (DOSE CALCULATOR)               -->
+    <!-- ========================================================= -->
+    <section id="panel-calculator" class="tab-panel hidden">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-start">
+        <!-- Sol Giriş Kartı -->
+        <div class="lg:col-span-6 pearl-surface rounded-[2rem] p-6 sm:p-7 space-y-5">
+          <div>
+            <span class="text-xs font-bold uppercase tracking-widest text-[#7A3B4E]" data-i18n="calcTag">Kişiselleştirilmiş Planlama</span>
+            <h2 class="font-serif text-2xl sm:text-3xl font-bold text-[#2B1A20] mt-0.5" data-i18n="calcTitle">SHIRA Günlük Doz Hesaplayıcı</h2>
+            <p class="text-xs sm:text-sm text-[#5C3D49] mt-1" data-i18n="calcSub">Kedinizin güncel ağırlığını ve klinik formunu seçerek günlük miktarı anında hesaplayın.</p>
+          </div>
+
+          <!-- 1. Kilo Girişi -->
+          <div class="space-y-3">
+            <div class="flex items-center justify-between">
+              <label for="catWeight" class="text-xs sm:text-sm font-bold text-[#2B1A20]" data-i18n="weightLabel">1. Kedinizin Güncel Ağırlığı (kg)</label>
+              <span id="weightDisplayBadge" class="px-2.5 py-0.5 rounded-lg bg-[#FBF2F5] text-[#5C2C3B] text-xs font-bold border border-[#D4B3BD]">2.30 kg</span>
+            </div>
+            <input id="catWeightSlider" type="range" step="0.05" min="0.4" max="10" value="2.3" oninput="syncWeightFromSlider(this.value)" class="w-full velvet-slider cursor-pointer" />
+            <div class="flex items-center gap-2.5">
+              <button type="button" onclick="adjustWeight(-0.1)" aria-label="Ağırlığı Azalt" class="w-11 h-11 rounded-2xl bg-white border border-[#C7A5B0] text-[#2B1A20] font-bold text-lg hover:bg-[#FBF2F5] active:scale-95 transition-all flex items-center justify-center shrink-0 cursor-pointer">−</button>
+              <input id="catWeight" type="number" step="0.05" min="0.4" max="15" value="2.3" oninput="calculateDose()" class="w-full h-11 text-center font-bold text-lg text-[#2B1A20] bg-white rounded-2xl border border-[#C7A5B0] focus:border-[#7A3B4E] focus:outline-none" />
+              <button type="button" onclick="adjustWeight(0.1)" aria-label="Ağırlığı Artır" class="w-11 h-11 rounded-2xl bg-white border border-[#C7A5B0] text-[#2B1A20] font-bold text-lg hover:bg-[#FBF2F5] active:scale-95 transition-all flex items-center justify-center shrink-0 cursor-pointer">+</button>
+            </div>
+          </div>
+
+          <!-- 2. FIP Klinik Formu (Flakon aktifken görünür) -->
+          <div id="clinicFormSection" class="space-y-2">
+            <label class="block text-xs sm:text-sm font-bold text-[#2B1A20]" data-i18n="formLabel">2. FIP Klinik Formu Seçiniz</label>
+            <div class="grid grid-cols-3 gap-2">
+              <button type="button" onclick="selectDosageRate(8, this)" class="dose-rate-btn w-full min-h-[70px] flex flex-col justify-between text-left px-2.5 py-2 rounded-2xl border-2 border-[#7A3B4E] bg-[#FBF2F5] transition-all cursor-pointer">
+                <div class="flex items-start justify-between gap-1 w-full">
+                  <span class="text-[12px] sm:text-[13px] font-bold text-[#2B1A20] leading-tight" data-i18n="formWet">Islak Form</span>
+                  <span style="background-color:#7A3B4E;color:#FFFFFF;" class="shrink-0 whitespace-nowrap text-[10px] font-bold px-1.5 py-0.5 rounded-full bg-[#7A3B4E] text-white leading-none">8 mg/kg</span>
+                </div>
+                <p class="text-[10.5px] text-[#5C3D49] leading-snug line-clamp-2 w-full mt-1.5" data-i18n="formWetDesc">Karın/göğüs sıvı birikimi</p>
+              </button>
+
+              <button type="button" onclick="selectDosageRate(10, this)" class="dose-rate-btn w-full min-h-[70px] flex flex-col justify-between text-left px-2.5 py-2 rounded-2xl border border-[#E5CED4] bg-white transition-all cursor-pointer">
+                <div class="flex items-start justify-between gap-1 w-full">
+                  <span class="text-[12px] sm:text-[13px] font-bold text-[#2B1A20] leading-tight" data-i18n="formDry">Kuru Form</span>
+                  <span style="background-color:#5C2C3B;color:#FFFFFF;" class="shrink-0 whitespace-nowrap text-[10px] font-bold px-1.5 py-0.5 rounded-full bg-[#5C2C3B] text-white leading-none">10 mg/kg</span>
+                </div>
+                <p class="text-[10.5px] text-[#5C3D49] leading-snug line-clamp-2 w-full mt-1.5" data-i18n="formDryDesc">Granülom, ateş, kilo kaybı</p>
+              </button>
+
+              <button type="button" onclick="selectDosageRate(12, this)" class="dose-rate-btn w-full min-h-[70px] flex flex-col justify-between text-left px-2.5 py-2 rounded-2xl border border-[#E5CED4] bg-white transition-all cursor-pointer">
+                <div class="flex items-start justify-between gap-1 w-full">
+                  <span class="text-[12px] sm:text-[13px] font-bold text-[#2B1A20] leading-tight" data-i18n="formNeuro">Nöro / Oküler</span>
+                  <span style="background-color:#2B1A20;color:#FFFFFF;" class="shrink-0 whitespace-nowrap text-[10px] font-bold px-1.5 py-0.5 rounded-full bg-[#2B1A20] text-white leading-none">12 mg/kg</span>
+                </div>
+                <p class="text-[10.5px] text-[#5C3D49] leading-snug line-clamp-2 w-full mt-1.5" data-i18n="formNeuroDesc">Denge kaybı, üveit</p>
+              </button>
+            </div>
+          </div>
+
+          <!-- Tablet Kilo Skalası Bilgilendirmesi (Tablet aktifken görünür) -->
+          <div id="tabletScaleNotice" class="hidden space-y-2">
+            <div class="flex items-center justify-between">
+              <span class="text-xs sm:text-sm font-bold text-[#2B1A20]" data-i18n="tabScaleTitle">2. Tablet Kilo Skalası (12 Saatte 1 Verilir)</span>
+              <span style="background-color:#5C2C3B;color:#FFFFFF;" class="px-2 py-0.5 rounded-md bg-[#5C2C3B] text-white text-[10px] font-bold" data-i18n="tabTwiceBadge">Günde 2 Kez</span>
+            </div>
+            <div class="grid grid-cols-2 gap-2 text-xs">
+              <div id="tier-box-1" class="p-2 rounded-xl bg-white border border-[#E5CED4] font-semibold text-[#2B1A20]">
+                ≤ 1.5 kg → <span class="text-[#7A3B4E] font-bold">0.5 Tablet</span>
+              </div>
+              <div id="tier-box-2" class="p-2 rounded-xl bg-white border border-[#E5CED4] font-semibold text-[#2B1A20]">
+                1.5 – 3.0 kg → <span class="text-[#7A3B4E] font-bold">1 Tablet</span>
+              </div>
+              <div id="tier-box-3" class="p-2 rounded-xl bg-white border border-[#E5CED4] font-semibold text-[#2B1A20]">
+                3.0 – 4.5 kg → <span class="text-[#7A3B4E] font-bold">1.5 Tablet</span>
+              </div>
+              <div id="tier-box-4" class="p-2 rounded-xl bg-white border border-[#E5CED4] font-semibold text-[#2B1A20]">
+                4.5 – 6.0 kg → <span class="text-[#7A3B4E] font-bold">2 Tablet</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- 3. SHIRA Formülasyon Tipi -->
+          <div class="space-y-2">
+            <label class="block text-xs sm:text-sm font-bold text-[#2B1A20]" data-i18n="concLabel">3. SHIRA Formülasyon Tipi</label>
+            <div class="grid grid-cols-2 gap-2.5">
+              <button type="button" onclick="selectFormulation('liquid20', this)" class="form-type-btn border-2 border-[#7A3B4E] bg-[#FBF2F5] rounded-2xl p-3.5 text-center transition-all cursor-pointer">
+                <div class="font-bold text-sm text-[#2B1A20]">20 mg/ml (7 ml)</div>
+                <div class="text-[11px] text-[#5C3D49] mt-0.5" data-i18n="concLiquid">Sıvı Flakon</div>
+              </button>
+
+              <button type="button" onclick="selectFormulation('tab35', this)" class="form-type-btn border border-[#E5CED4] bg-white rounded-2xl p-3.5 text-center transition-all cursor-pointer">
+                <div class="font-bold text-sm text-[#2B1A20]">35 mg (45 Tablet)</div>
+                <div class="text-[11px] text-[#5C3D49] mt-0.5" data-i18n="concTab35">Oral Tablet Kutusu</div>
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Sağ Gül Kuvarsı & Şampanya İpeği Sonuç Kartı -->
+        <div class="lg:col-span-6 velvet-royal-bg velvet-grain rounded-[2rem] p-6 sm:p-7 text-[#2B1A20] shadow-xl">
+          <div class="relative z-10 space-y-5">
+            <div class="flex items-start justify-between gap-3">
+              <div>
+                <span class="text-[11px] font-bold uppercase tracking-widest text-[#5C2C3B]" data-i18n="resHeader">Günlük Hesaplanan Doz</span>
+                <h3 class="font-serif text-xl sm:text-2xl font-bold text-[#2B1A20] mt-0.5" data-i18n="resSubHeader">24 Saatte Bir Uygulama</h3>
+              </div>
+              <div class="w-10 h-10 rounded-2xl bg-white border border-[#E5CED4] flex items-center justify-center shrink-0">
+                <svg class="w-5 h-5 text-[#7A3B4E]" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+              </div>
+            </div>
+
+            <!-- Günlük Etken Madde & Hacim / Tablet Kutuları -->
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+              <div class="frosted-dark-glass rounded-2xl p-4 space-y-1">
+                <div id="leftMetricTitle" class="text-xs text-[#5C2C3B] font-semibold" data-i18n="dailyMgLabel">Günlük Etken Madde</div>
+                <div id="leftMetricValue" class="text-2xl sm:text-3xl font-extrabold tracking-tight text-[#2B1A20]">18.4 mg</div>
+                <div id="formulaBreakdown" class="text-[11px] text-[#5C3D49]">2.30 kg × 8 mg/kg</div>
+              </div>
+
+              <div class="frosted-dark-glass rounded-2xl p-4 space-y-1">
+                <div id="primaryUnitTitle" class="text-xs text-[#7A3B4E] font-semibold" data-i18n="dailyMlLabel">Günlük Enjeksiyon Miktarı</div>
+                <div id="resultPrimaryCombined" class="text-xl sm:text-2xl font-extrabold tracking-tight text-[#5C2C3B]">0.92 cc (0.92 ml)</div>
+                <div id="concentrationNote" class="text-[11px] text-[#5C3D49]">7 ml / 20 mg/ml Flakon</div>
+              </div>
+            </div>
+
+            <!-- Özet Bilgi Bloğu -->
+            <div class="frosted-dark-glass rounded-2xl p-4 space-y-2.5 text-xs">
+              <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-1 border-b border-[#E5CED4] pb-2">
+                <span class="text-[#5C3D49] font-medium" data-i18n="weeklyEstimate">7 Günlük (Haftalık) İhtiyaç:</span>
+                <span id="weeklyResult" class="font-bold text-[#2B1A20] sm:text-right">6.44 cc — 0.92 Flakon (1 Flakon)</span>
+              </div>
+              <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-1 border-b border-[#E5CED4] pb-2">
+                <span class="text-[#5C3D49] font-medium" data-i18n="total84Label">84 Günlük Toplam İhtiyaç:</span>
+                <span id="total84Result" class="font-bold text-[#5C2C3B] sm:text-right">12 Flakon (Son flakonda 6.72 ml kalır)</span>
+              </div>
+              <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-1">
+                <span class="text-[#5C3D49] font-medium" data-i18n="protocolTipTitle">Uygulama Saati Kuralı:</span>
+                <span id="protocolTipVal" class="font-semibold text-[#2B1A20] sm:text-right" data-i18n="protocolTipVal">Her gün aynı saatte (±30 dk)</span>
+              </div>
+            </div>
+
+            <!-- PNG Doz Kartı Oluştur ve Paylaş Butonu -->
+            <button type="button" onclick="downloadAndShareCard()" style="background-color:#5C2C3B;color:#FFFFFF;" class="w-full py-3.5 px-5 rounded-2xl btn-velvet-primary text-white font-bold text-xs sm:text-sm shadow-lg transition-all flex items-center justify-center gap-2 cursor-pointer">
+              <svg class="w-4 h-4 text-[#F3DCE2] shrink-0" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M4 16l4.586-4.586a2 2 0 012.828 0L16 16m-2-2l1.586-1.586a2 2 0 012.828 0L20 14m-6-6h.01M6 20h12a2 2 0 002-2V6a2 2 0 00-2-2H6a2 2 0 00-2 2v12a2 2 0 002 2z"/></svg>
+              <span class="text-white font-bold" data-i18n="shareWaBtn">Doz Kartı Oluştur ve Paylaş (PNG)</span>
+            </button>
+
+            <p class="text-[11px] text-[#5C3D49] leading-relaxed" data-i18n="calcDisclaimer">
+              Uyarı: Kediniz kilo aldıkça (özellikle yavru kedilerde haftalık tartım ile) doz miktarı yeniden hesaplanmalıdır. Doz düşürülmesi önerilmez.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========================================================= -->
+    <!-- 4. SEKME: 6 NOKTALI ENJEKSİYON HARİTASI (INJECTION MAP)   -->
+    <!-- ========================================================= -->
+    <section id="panel-guide" class="tab-panel hidden space-y-6">
+      <div class="pearl-surface rounded-[2rem] p-6 sm:p-8 space-y-6">
+        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+          <div>
+            <span class="text-xs font-bold uppercase tracking-widest text-[#7A3B4E]" data-i18n="guideTag">Deri Altı (Subkutan) Uygulama</span>
+            <h2 class="font-serif text-2xl sm:text-3xl font-bold text-[#2B1A20] mt-1" data-i18n="guideTitle">6 Noktalı Enjeksiyon Rotasyon Haritası</h2>
+            <p class="text-xs sm:text-sm text-[#5C3D49] mt-1" data-i18n="guideSub">Aynı bölgeye üst üste enjeksiyon yapmaktan kaçınmak ve cilt tahrişini önlemek için harita üzerindeki 1–6 numaralı bölgelere dokunun.</p>
+          </div>
+          <span class="px-3.5 py-2 rounded-2xl bg-[#FBF2F5] text-[#5C2C3B] text-xs font-bold border border-[#D4B3BD] w-fit shrink-0" data-i18n="needleTip">
+            Önerilen İğne: 21G – 23G (Yeşil / Mavi Uç)
+          </span>
+        </div>
+
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-center">
+          <!-- Sol İnteraktif Kedi Anatomik Dorsal/Lateral Silüeti -->
+          <div class="lg:col-span-6 velvet-royal-bg velvet-grain rounded-3xl p-5 sm:p-6 text-[#2B1A20] shadow-xl space-y-4">
+            <div class="relative z-10 flex items-center justify-between text-xs text-[#5C2C3B]">
+              <span class="font-semibold" data-i18n="svgTopView">Üstten Görünüm (Sırt & Yan Hatlar)</span>
+              <span data-i18n="svgTapHint">Bölge seçmek için numaraya dokunun</span>
+            </div>
+
+            <div class="relative z-10 flex justify-center">
+              <svg viewBox="0 0 320 260" class="w-full max-w-[340px] h-auto select-none">
+                <path d="M160 22 C136 22, 122 36, 120 52 L106 34 L114 62 C104 74, 98 92, 98 122 C98 158, 102 192, 118 214 C130 230, 145 234, 160 234 C175 234, 190 230, 202 214 C218 192, 222 158, 222 122 C222 92, 216 74, 206 62 L214 34 L200 52 C198 36, 184 22, 160 22 Z"
+                      fill="rgba(255,255,255,0.88)" stroke="rgba(122,59,78,0.55)" stroke-width="2" />
+                <path d="M160 234 C160 248, 182 252, 198 244" fill="none" stroke="rgba(122,59,78,0.55)" stroke-width="4" stroke-linecap="round" />
+                <line x1="160" y1="68" x2="160" y2="215" stroke="rgba(122,59,78,0.38)" stroke-width="1.5" stroke-dasharray="4 4" />
+
+                <g onclick="selectZone(1)" class="cursor-pointer">
+                  <circle id="pulse-1" cx="126" cy="96" r="18" fill="#5C2C3B" opacity="0.45" class="zone-pulse" />
+                  <circle id="zone-circle-1" cx="126" cy="96" r="15" fill="#5C2C3B" stroke="#FFFFFF" stroke-width="3" />
+                  <text id="zone-text-1" x="126" y="101" text-anchor="middle" font-size="13" font-weight="800" fill="#FFFFFF">1</text>
+                </g>
+
+                <g onclick="selectZone(2)" class="cursor-pointer">
+                  <circle id="pulse-2" cx="194" cy="96" r="18" fill="#5C2C3B" opacity="0" class="zone-pulse" />
+                  <circle id="zone-circle-2" cx="194" cy="96" r="15" fill="#FFFFFF" stroke="#5C2C3B" stroke-width="2" />
+                  <text id="zone-text-2" x="194" y="101" text-anchor="middle" font-size="13" font-weight="800" fill="#2B1A20">2</text>
+                </g>
+
+                <g onclick="selectZone(3)" class="cursor-pointer">
+                  <circle id="pulse-3" cx="124" cy="142" r="18" fill="#5C2C3B" opacity="0" class="zone-pulse" />
+                  <circle id="zone-circle-3" cx="124" cy="142" r="15" fill="#FFFFFF" stroke="#5C2C3B" stroke-width="2" />
+                  <text id="zone-text-3" x="124" y="147" text-anchor="middle" font-size="13" font-weight="800" fill="#2B1A20">3</text>
+                </g>
+
+                <g onclick="selectZone(4)" class="cursor-pointer">
+                  <circle id="pulse-4" cx="196" cy="142" r="18" fill="#5C2C3B" opacity="0" class="zone-pulse" />
+                  <circle id="zone-circle-4" cx="196" cy="142" r="15" fill="#FFFFFF" stroke="#5C2C3B" stroke-width="2" />
+                  <text id="zone-text-4" x="196" y="147" text-anchor="middle" font-size="13" font-weight="800" fill="#2B1A20">4</text>
+                </g>
+
+                <g onclick="selectZone(5)" class="cursor-pointer">
+                  <circle id="pulse-5" cx="128" cy="188" r="18" fill="#5C2C3B" opacity="0" class="zone-pulse" />
+                  <circle id="zone-circle-5" cx="128" cy="188" r="15" fill="#FFFFFF" stroke="#5C2C3B" stroke-width="2" />
+                  <text id="zone-text-5" x="128" y="193" text-anchor="middle" font-size="13" font-weight="800" fill="#2B1A20">5</text>
+                </g>
+
+                <g onclick="selectZone(6)" class="cursor-pointer">
+                  <circle id="pulse-6" cx="192" cy="188" r="18" fill="#5C2C3B" opacity="0" class="zone-pulse" />
+                  <circle id="zone-circle-6" cx="192" cy="188" r="15" fill="#FFFFFF" stroke="#5C2C3B" stroke-width="2" />
+                  <text id="zone-text-6" x="192" y="193" text-anchor="middle" font-size="13" font-weight="800" fill="#2B1A20">6</text>
+                </g>
+              </svg>
+            </div>
+
+            <div class="relative z-10 grid grid-cols-6 gap-1.5">
+              <button type="button" id="zbtn-1" onclick="selectZone(1)" style="background-color:#5C2C3B;color:#FFFFFF;" class="py-2 rounded-xl bg-[#5C2C3B] text-white font-bold text-xs shadow transition-all cursor-pointer">1</button>
+              <button type="button" id="zbtn-2" onclick="selectZone(2)" class="py-2 rounded-xl bg-white text-[#2B1A20] border border-[#5C2C3B]/35 font-semibold text-xs transition-all cursor-pointer">2</button>
+              <button type="button" id="zbtn-3" onclick="selectZone(3)" class="py-2 rounded-xl bg-white text-[#2B1A20] border border-[#5C2C3B]/35 font-semibold text-xs transition-all cursor-pointer">3</button>
+              <button type="button" id="zbtn-4" onclick="selectZone(4)" class="py-2 rounded-xl bg-white text-[#2B1A20] border border-[#5C2C3B]/35 font-semibold text-xs transition-all cursor-pointer">4</button>
+              <button type="button" id="zbtn-5" onclick="selectZone(5)" class="py-2 rounded-xl bg-white text-[#2B1A20] border border-[#5C2C3B]/35 font-semibold text-xs transition-all cursor-pointer">5</button>
+              <button type="button" id="zbtn-6" onclick="selectZone(6)" class="py-2 rounded-xl bg-white text-[#2B1A20] border border-[#5C2C3B]/35 font-semibold text-xs transition-all cursor-pointer">6</button>
+            </div>
+          </div>
+
+          <!-- Sağ Bölge Detayı ve Teknik İpuçları -->
+          <div class="lg:col-span-6 space-y-4">
+            <div class="velvet-plush-card rounded-3xl p-6 space-y-3">
+              <div class="flex items-center justify-between gap-2">
+                <span class="text-xs font-bold uppercase tracking-wider text-[#7A3B4E]" data-i18n="selectedZoneLabel">Seçili Rotasyon Bölgesi</span>
+                <span class="px-2.5 py-1 rounded-lg bg-[#FBF2F5] text-[#5C2C3B] text-[11px] font-bold border border-[#D4B3BD]" data-i18n="rotationCycle">Döngü: 6 günde bir aynı noktaya dönülür</span>
+              </div>
+
+              <div class="flex items-start gap-3.5">
+                <div id="zoneBadgeNum" style="background-color:#5C2C3B;color:#FFFFFF;" class="w-10 h-10 rounded-2xl btn-velvet-primary text-white font-extrabold text-base flex items-center justify-center shrink-0">1</div>
+                <div class="space-y-1.5">
+                  <h3 id="zoneTitle" class="font-bold text-base sm:text-lg text-[#2B1A20]">1. Bölge — Sol Omuz Arkası (Skapula Gerisi)</h3>
+                  <p id="zoneDesc" class="text-xs sm:text-sm text-[#5C3D49] leading-relaxed">
+                    Boyun kökünün hemen gerisinde, sol kürek kemiğinin 2–3 cm yanındaki gevşek deri kıvrımıdır. Deri altı boşluğu geniştir ve kedinin erişip yalaması zordur.
+                  </p>
+                </div>
+              </div>
+            </div>
+
+            <div class="velvet-plush-card rounded-3xl p-6 space-y-3">
+              <h4 class="font-bold text-sm sm:text-base text-[#2B1A20]" data-i18n="checklistTitle">Subkutan Uygulama Tekniği & İpuçları</h4>
+              <ul class="space-y-2.5 text-xs sm:text-sm text-[#5C3D49]">
+                <li class="flex items-start gap-2.5">
+                  <span class="w-5 h-5 rounded-full bg-[#FBF2F5] border border-[#D4B3BD] text-[#5C2C3B] font-bold text-xs flex items-center justify-center shrink-0 mt-0.5">✓</span>
+                  <span data-i18n="tip1">Deri Çadırı (Skin Tenting) & 45° Açı: Deriyi başparmak ve işaret parmağıyla nazikçe kaldırarak çadır oluşturun; iğneyi 45° açıyla deri altı boşluğuna yerleştirin ve her gün farklı bir noktaya rotasyon yapın.</span>
+                </li>
+                <li class="flex items-start gap-2.5">
+                  <span class="w-5 h-5 rounded-full bg-[#FBF2F5] border border-[#D4B3BD] text-[#5C2C3B] font-bold text-xs flex items-center justify-center shrink-0 mt-0.5">✓</span>
+                  <span data-i18n="tip2">Steril İğne Değişimi: Flakondan ilacı çektikten sonra, cilde giriş konforu için enjektör ucunu yeni steril bir iğne ucuyla değiştirin.</span>
+                </li>
+                <li class="flex items-start gap-2.5">
+                  <span class="w-5 h-5 rounded-full bg-[#FBF2F5] border border-[#D4B3BD] text-[#5C2C3B] font-bold text-xs flex items-center justify-center shrink-0 mt-0.5">✓</span>
+                  <span data-i18n="tip3">Uygulama Sonrası Temizlik: Uygulama sonrası bölgeyi nemli bir pamukla silerek tüy üzerinde kalan olası damlaları temizleyin.</span>
+                </li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========================================================= -->
+    <!-- 5. SEKME: ÖNEMLİ UYARILAR (PRECAUTIONS)                   -->
+    <!-- ========================================================= -->
+    <section id="panel-precautions" class="tab-panel hidden space-y-6">
+      <div class="pearl-surface rounded-[2rem] p-6 sm:p-8 space-y-6">
+        <div class="space-y-2">
+          <span class="text-xs font-bold uppercase tracking-widest text-[#7A3B4E]" data-i18n="precTag">Güvenli Süreç Yönetimi & İlaç Etkileşimleri</span>
+          <h2 class="font-serif text-2xl sm:text-3xl font-bold text-[#2B1A20]" data-i18n="precTitle">Önemli Uyarılar & Kullanılmaması Önerilen İlaçlar</h2>
+          <p class="text-xs sm:text-sm text-[#5C3D49] leading-relaxed" data-i18n="precIntro">
+            84 günlük antiviral protokolün etkinliğini korumak ve bağışıklık yanıtının baskılanmasını önlemek için süreç boyunca kaçınılması gereken ilaç grupları ve uygulamalar aşağıda özetlenmiştir.
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-6">
+          <!-- Sol Kolon: Kullanılmaması Önerilen İlaç ve Takviye Grupları -->
+          <div class="velvet-plush-card rounded-3xl p-6 space-y-4">
+            <div class="flex items-center gap-3 border-b border-[#E5CED4] pb-3.5">
+              <div class="w-10 h-10 rounded-2xl bg-rose-100 text-rose-800 flex items-center justify-center shrink-0">
+                <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M18.364 18.364A9 9 0 005.636 5.636m12.728 12.728A9 9 0 015.636 5.636m12.728 12.728L5.636 5.636"/></svg>
+              </div>
+              <div>
+                <span class="text-[11px] font-bold uppercase tracking-wider text-rose-700" data-i18n="medAvoidBadge">İlaç & Takviye Uyarıları</span>
+                <h3 class="font-serif text-lg sm:text-xl font-bold text-[#2B1A20]" data-i18n="medAvoidTitle">Kullanılmaması Önerilen İlaç ve Takviye Grupları</h3>
+              </div>
+            </div>
+
+            <div class="space-y-3">
+              <div class="p-4 rounded-2xl bg-white border border-rose-200 space-y-1">
+                <div class="font-bold text-xs sm:text-sm text-[#2B1A20]" data-i18n="med1Title">1. Sistemik Kortikosteroidler (Prednizolon, Deksametazon vb.)</div>
+                <p class="text-xs text-[#5C3D49] leading-relaxed" data-i18n="med1Desc">
+                  Bağışıklık sistemini baskılayarak viral temizlenmeyi yavaşlatabildiği için rutin olarak eş zamanlı kullanılmamalıdır. Yalnızca veteriner hekim kontrolünde kısa süreli acil durumlar (şiddetli nefes darlığı/ödem stabilizasyonu) istisnadır.
+                </p>
+              </div>
+
+              <div class="p-4 rounded-2xl bg-white border border-rose-200 space-y-1">
+                <div class="font-bold text-xs sm:text-sm text-[#2B1A20]" data-i18n="med2Title">2. Florokinolon Grubu Antibiyotikler (Enrofloksasin / Baytril, Marbofloksasin, Pradofloksasin)</div>
+                <p class="text-xs text-[#5C3D49] leading-relaxed" data-i18n="med2Desc">
+                  Merkezi sinir sistemi yan etki riski ve kan-beyin bariyeri hassasiyeti nedeniyle nörolojik bulgu riski taşıyan FIP vakalarında zorunlu olmadıkça tercih edilmemelidir.
+                </p>
+              </div>
+
+              <div class="p-4 rounded-2xl bg-white border border-rose-200 space-y-1">
+                <div class="font-bold text-xs sm:text-sm text-[#2B1A20]" data-i18n="med3Title">3. L-Lizin (L-Lysine) Takviyeleri</div>
+                <p class="text-xs text-[#5C3D49] leading-relaxed" data-i18n="med3Desc">
+                  Arjinin antagonisti yapısı nedeniyle koronavirüs replikasyon dinamiklerinde önerilmez; içerik listesinde L-Lizin bulunan macun ve takviyelere süreç boyunca ara verilmelidir.
+                </p>
+              </div>
+
+              <div class="p-4 rounded-2xl bg-white border border-rose-200 space-y-1">
+                <div class="font-bold text-xs sm:text-sm text-[#2B1A20]" data-i18n="med4Title">4. Bağışıklık Baskılayıcı İlaçlar (Siklosporin vb.)</div>
+                <p class="text-xs text-[#5C3D49] leading-relaxed" data-i18n="med4Desc">
+                  Antiviral protokolle hedeflenen hücresel bağışıklık yanıtını zayıflatacağı için kullanılmamalıdır.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Sağ Kolon: Tedavi Sürecinde Kaçınılması Gereken Uygulamalar -->
+          <div class="velvet-plush-card rounded-3xl p-6 space-y-4">
+            <div class="flex items-center gap-3 border-b border-[#E5CED4] pb-3.5">
+              <div class="w-10 h-10 rounded-2xl bg-amber-100 text-amber-800 flex items-center justify-center shrink-0">
+                <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M12 9v2m0 4h.01m-6.938 4h13.856c1.54 0 2.502-1.667 1.732-3L13.732 4c-.77-1.333-2.694-1.333-3.464 0L3.34 16c-.77 1.333.192 3 1.732 3z"/></svg>
+              </div>
+              <div>
+                <span class="text-[11px] font-bold uppercase tracking-wider text-amber-700" data-i18n="pracAvoidBadge">Protokol & Yaşam Düzeni</span>
+                <h3 class="font-serif text-lg sm:text-xl font-bold text-[#2B1A20]" data-i18n="pracAvoidTitle">Tedavi Sürecinde Kaçınılması Gereken Uygulamalar</h3>
+              </div>
+            </div>
+
+            <div class="space-y-3">
+              <div class="p-4 rounded-2xl bg-white border border-amber-200 space-y-1">
+                <div class="font-bold text-xs sm:text-sm text-[#2B1A20]" data-i18n="prac1Title">1. Rutin Kısırlaştırma, Zorunlu Olmayan Cerrahi İşlemler ve Aşılamalar</div>
+                <p class="text-xs text-[#5C3D49] leading-relaxed" data-i18n="prac1Desc">
+                  84 günlük tedavi ve takip eden 84 günlük gözlem süreci tamamlanana kadar rutin kısırlaştırma (spaying/neutering), zorunlu olmayan cerrahi işlemler ve aşılamaların ertelenmesi önerilir. Acil durumlarda veteriner hekim değerlendirmesi esastır.
+                </p>
+              </div>
+
+              <div class="p-4 rounded-2xl bg-white border border-amber-200 space-y-1">
+                <div class="font-bold text-xs sm:text-sm text-[#2B1A20]" data-i18n="prac2Title">2. Doz Atlama veya Uygulama Saatini Kaydırma (&gt; ±30 dk)</div>
+                <p class="text-xs text-[#5C3D49] leading-relaxed" data-i18n="prac2Desc">
+                  Enjeksiyonlarda 24 saatte bir (±30 dk), oral tabletlerde ise 12 saatte bir (±30 dk) düzeni korunmalıdır. Dozun atlanması veya ±30 dakikanın üzerinde kaydırılması viral direnç riskini artırır.
+                </p>
+              </div>
+
+              <div class="p-4 rounded-2xl bg-white border border-amber-200 space-y-1">
+                <div class="font-bold text-xs sm:text-sm text-[#2B1A20]" data-i18n="prac3Title">3. İyileşme Görülünce 84 Günlük Döngüyü Erken Bırakma</div>
+                <p class="text-xs text-[#5C3D49] leading-relaxed" data-i18n="prac3Desc">
+                  İlk haftalarda ateş düşüp iştah ve enerji düzelse bile virüs tamamen temizlenmemiştir. 84 gün tamamlanmadan ve son kan tahlilleri görülmeden uygulama kesilmemelidir.
+                </p>
+              </div>
+
+              <div class="p-4 rounded-2xl bg-white border border-amber-200 space-y-1">
+                <div class="font-bold text-xs sm:text-sm text-[#2B1A20]" data-i18n="prac4Title">4. Haftalık Kilo Artışına Rağmen Sabit Dozda Kalma</div>
+                <p class="text-xs text-[#5C3D49] leading-relaxed" data-i18n="prac4Desc">
+                  Kedi kilo aldıkça mg/kg oranı düşeceğinden haftalık tartım yapılmadan sabit dozla devam edilmemeli, artan kiloya göre doz güncellenmelidir.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========================================================= -->
+    <!-- 6. SEKME: SIKÇA SORULAN SORULAR (SSS / FAQ)               -->
+    <!-- ========================================================= -->
+    <section id="panel-faq" class="tab-panel hidden space-y-6">
+      <div class="pearl-surface rounded-[2rem] p-6 sm:p-8 space-y-6">
+        <div>
+          <span class="text-xs font-bold uppercase tracking-widest text-[#7A3B4E]" data-i18n="faqTag">Merak Edilenler & Protokol Rehberi</span>
+          <h2 class="font-serif text-2xl sm:text-3xl font-bold text-[#2B1A20] mt-1" data-i18n="faqMainTitle">Sıkça Sorulan Sorular (SSS)</h2>
+          <p class="text-sm text-[#5C3D49] mt-1.5" data-i18n="faqMainSub">84 günlük protokol süreci, haftalık kilo takibi, uygulama saati disiplini, oral tabletlerde açlık süresi, saklama koşulları ve kan tahlili kontrolleri hakkında en sık sorulan sorular.</p>
+        </div>
+
+        <div class="space-y-3">
+          <!-- Soru 1 -->
+          <details class="velvet-plush-card rounded-2xl p-5 group" open>
+            <summary class="font-bold text-sm sm:text-base text-[#2B1A20] cursor-pointer list-none flex items-center justify-between gap-3">
+              <span data-i18n="faq1Q">1. 84 günlük (12 haftalık) protokol neden erken kesilmemelidir?</span>
+              <span class="w-7 h-7 rounded-xl bg-[#FBF2F5] border border-[#D4B3BD] text-[#5C2C3B] flex items-center justify-center text-xs shrink-0 group-open:rotate-180 transition-transform">▼</span>
+            </summary>
+            <p class="text-xs sm:text-sm text-[#5C3D49] mt-3 leading-relaxed border-t border-[#E5CED4] pt-3" data-i18n="faq1A">
+              İlk haftalarda ateşin düşmesi ve iştahın geri dönmesi klinik iyileşmenin başladığını gösterir; ancak virüsün makrofaj rezervuarlarından tamamen temizlenmesi ve bağışıklık sisteminin kalıcı kontrol sağlaması için kesintisiz 84 günlük (12 haftalık) uygulama gereklidir. Erken kesilen uygulamalarda nüks (relaps) riski yükselir. 84. gün kan tahlilleri uygun bulunduğunda uygulama tamamlanır ve 84 günlük ilaçsız gözlem süreci başlar.
+            </p>
+          </details>
+
+          <!-- Soru 2 -->
+          <details class="velvet-plush-card rounded-2xl p-5 group">
+            <summary class="font-bold text-sm sm:text-base text-[#2B1A20] cursor-pointer list-none flex items-center justify-between gap-3">
+              <span data-i18n="faq2Q">2. Kedim kilo aldıkça haftalık tartım ve doz yeniden hesaplaması nasıl yapılır?</span>
+              <span class="w-7 h-7 rounded-xl bg-[#FBF2F5] border border-[#D4B3BD] text-[#5C2C3B] flex items-center justify-center text-xs shrink-0 group-open:rotate-180 transition-transform">▼</span>
+            </summary>
+            <p class="text-xs sm:text-sm text-[#5C3D49] mt-3 leading-relaxed border-t border-[#E5CED4] pt-3" data-i18n="faq2A">
+              Özellikle gelişme çağındaki yavru kediler ve iştahı açılıp hızla kilo alan kediler haftada bir düzenli olarak tartılmalı, artan kiloya göre günlük doz yeniden hesaplanmalıdır. Geçici sıvı atılımı veya kısa süreli kilo dalgalanmalarında ise doz kesinlikle düşürülmez.
+            </p>
+          </details>
+
+          <!-- Soru 3 -->
+          <details class="velvet-plush-card rounded-2xl p-5 group">
+            <summary class="font-bold text-sm sm:text-base text-[#2B1A20] cursor-pointer list-none flex items-center justify-between gap-3">
+              <span data-i18n="faq3Q">3. ±30 dakika uygulama saati kuralı neden önemlidir ve gecikme olursa ne yapılmalıdır?</span>
+              <span class="w-7 h-7 rounded-xl bg-[#FBF2F5] border border-[#D4B3BD] text-[#5C2C3B] flex items-center justify-center text-xs shrink-0 group-open:rotate-180 transition-transform">▼</span>
+            </summary>
+            <p class="text-xs sm:text-sm text-[#5C3D49] mt-3 leading-relaxed border-t border-[#E5CED4] pt-3" data-i18n="faq3A">
+              Kandaki etken madde düzeyinin sabit kalması için uygulamaların her gün aynı saatte (±30 dakikalık tolerans aralığında) yapılması gerekir. Nadiren birkaç saatlik gecikme yaşanırsa doz hatırlandığı anda uygulanmalı ve sonraki günlerin saatleri kademeli olarak orijinal saate geri çekilmelidir; hiçbir zaman çift doz uygulanmaz.
+            </p>
+          </details>
+
+          <!-- Soru 4 -->
+          <details class="velvet-plush-card rounded-2xl p-5 group">
+            <summary class="font-bold text-sm sm:text-base text-[#2B1A20] cursor-pointer list-none flex items-center justify-between gap-3">
+              <span data-i18n="faq4Q">4. Oral tablet kullanımında açlık penceresi (beslenmeden 30 dk önce ve sonra) nasıl uygulanır?</span>
+              <span class="w-7 h-7 rounded-xl bg-[#FBF2F5] border border-[#D4B3BD] text-[#5C2C3B] flex items-center justify-center text-xs shrink-0 group-open:rotate-180 transition-transform">▼</span>
+            </summary>
+            <p class="text-xs sm:text-sm text-[#5C3D49] mt-3 leading-relaxed border-t border-[#E5CED4] pt-3" data-i18n="faq4A">
+              Oral tabletlerin sindirim sisteminden maksimum düzeyde emilebilmesi için uygulamadan 30 dakika önce ve 30 dakika sonra mama verilmemesi (mide boşken uygulanması) önerilir. Su tüketiminde bir kısıtlama yoktur; tablet yutturulduktan sonra arkasından 2–3 ml su içirilmesi yemek borusundan rahat geçiş sağlar.
+            </p>
+          </details>
+
+          <!-- Soru 5 -->
+          <details class="velvet-plush-card rounded-2xl p-5 group">
+            <summary class="font-bold text-sm sm:text-base text-[#2B1A20] cursor-pointer list-none flex items-center justify-between gap-3">
+              <span data-i18n="faq5Q">5. Saklama koşulları nelerdir? Oda sıcaklığı yeterli midir, soğuk zincir gerekir mi?</span>
+              <span class="w-7 h-7 rounded-xl bg-[#FBF2F5] border border-[#D4B3BD] text-[#5C2C3B] flex items-center justify-center text-xs shrink-0 group-open:rotate-180 transition-transform">▼</span>
+            </summary>
+            <p class="text-xs sm:text-sm text-[#5C3D49] mt-3 leading-relaxed border-t border-[#E5CED4] pt-3" data-i18n="faq5A">
+              Flakon ve oral tabletler oda sıcaklığında, doğrudan güneş ışığından korunarak serin ve kuru bir dolap içinde muhafaza edilmelidir. Buzdolabı veya soğuk zincir gerektirmez; aşırı soğuk ortam sıvı formülasyonlarda kristalleşmeye yol açabilir.
+            </p>
+          </details>
+
+          <!-- Soru 6 -->
+          <details class="velvet-plush-card rounded-2xl p-5 group">
+            <summary class="font-bold text-sm sm:text-base text-[#2B1A20] cursor-pointer list-none flex items-center justify-between gap-3">
+              <span data-i18n="faq6Q">6. 4., 8. ve 12. haftalarda önerilen kan tahlilleri ve takip değerleri nelerdir?</span>
+              <span class="w-7 h-7 rounded-xl bg-[#FBF2F5] border border-[#D4B3BD] text-[#5C2C3B] flex items-center justify-center text-xs shrink-0 group-open:rotate-180 transition-transform">▼</span>
+            </summary>
+            <p class="text-xs sm:text-sm text-[#5C3D49] mt-3 leading-relaxed border-t border-[#E5CED4] pt-3" data-i18n="faq6A">
+              4., 8. ve 12. haftalarda Tam Kan Sayımı (CBC) ve biyokimya panelleri kontrol edilir. Özellikle Albümin/Globulin (A/G) oranının 0.6–0.8 bandının üzerine yükselmesi, yüksek seyreden total protein ve globulin değerlerinin düşmesi, hematokrit (HCT) ile lenfosit değerlerinin normale dönmesi ve organ enzimlerinin (ALT, AST, bilirubin) dengelenmesi beklenir.
+            </p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========================================================= -->
+    <!-- 7. SEKME: İLETİŞİM & DOĞRUDAN DESTEK (CONTACT)            -->
+    <!-- ========================================================= -->
+    <section id="panel-contact" class="tab-panel hidden space-y-6">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-6">
+        <!-- Sol Kart: SHIRA Doğrudan Destek Hattı (@shirafip) -->
+        <div class="lg:col-span-6 velvet-royal-bg velvet-grain rounded-[2rem] p-6 sm:p-8 text-[#2B1A20] shadow-xl space-y-6">
+          <div class="relative z-10 space-y-5">
+            <span class="text-xs font-bold uppercase tracking-widest text-[#5C2C3B]" data-i18n="contactTag">7/24 Bilimsel Bilgilendirme & Topluluk Dayanışması</span>
+            <h2 class="font-serif text-2xl sm:text-3xl font-bold text-[#2B1A20]" data-i18n="contactTitle">SHIRA Doğrudan Destek Hattı</h2>
+            <p class="text-sm text-[#5C3D49] leading-relaxed" data-i18n="contactDesc">
+              FIP teşhisi sonrası zaman kaybetmeden doğru bilgiye ulaşmak çok önemlidir. Bilimsel bilgilendirme, doz hesaplama rehberliği ve topluluk dayanışması için doğrudan WhatsApp üzerinden bize ulaşabilirsiniz.
+            </p>
+
+            <!-- WhatsApp Yönlendirme Kartı (@shirafip) -->
+            <div class="frosted-dark-glass rounded-2xl p-5 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+              <div>
+                <div class="text-xs text-[#5C2C3B] font-semibold" data-i18n="waDirectLabel">Resmi WhatsApp İletişim Kanalı</div>
+                <div class="text-lg sm:text-xl font-extrabold tracking-wide text-[#2B1A20] mt-0.5" data-i18n="waChannelName">0543 821 15 06 (@shirafip)</div>
+              </div>
+              <a id="contactWaChatBtn" href="https://wa.me/905438211506?text=Merhaba%20SHIRA%2C%20kedim%20i%C3%A7in%20FIP%20bilgilendirme%20almak%20istiyorum." target="_blank" rel="noopener noreferrer" style="background-color:#5C2C3B;color:#FFFFFF;" class="px-5 py-3 rounded-xl btn-velvet-primary text-white font-bold text-xs sm:text-sm text-center shadow-lg transition-all">
+                <span class="text-white font-bold" data-i18n="waStartChat">WhatsApp Sohbeti Başlat</span>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Sağ Kart: Hızlı Ön Değerlendirme Mesajı Formu -->
+        <div class="lg:col-span-6 pearl-surface rounded-[2rem] p-6 sm:p-8 space-y-5">
+          <div>
+            <h3 class="font-serif text-2xl font-bold text-[#2B1A20]" data-i18n="formHeader">Hızlı Ön Değerlendirme Mesajı</h3>
+            <p class="text-xs sm:text-sm text-[#5C3D49] mt-1" data-i18n="formSub">Bilgileri doldurarak tek dokunuşla yapılandırılmış WhatsApp mesajı oluşturabilirsiniz.</p>
+          </div>
+
+          <form onsubmit="submitQuickInquiry(event)" class="space-y-4">
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-3.5">
+              <div>
+                <label class="block text-xs font-bold text-[#2B1A20] mb-1.5" data-i18n="lblOwnerName">Adınız</label>
+                <input id="inqOwnerName" type="text" required oninput="updateWaFormHref()" placeholder="Adınız ve Soyadınız" class="w-full px-3.5 py-2.5 rounded-xl bg-white border border-[#C7A5B0] focus:border-[#7A3B4E] focus:outline-none text-sm" />
+              </div>
+              <div>
+                <label class="block text-xs font-bold text-[#2B1A20] mb-1.5" data-i18n="lblPhone">Telefon Numaranız</label>
+                <input id="inqPhone" type="tel" required oninput="updateWaFormHref()" placeholder="Örn: 05XX XXX XX XX" class="w-full px-3.5 py-2.5 rounded-xl bg-white border border-[#C7A5B0] focus:border-[#7A3B4E] focus:outline-none text-sm" />
+              </div>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-3.5">
+              <div>
+                <label class="block text-xs font-bold text-[#2B1A20] mb-1.5" data-i18n="lblCatName">Kedinizin Adı</label>
+                <input id="inqCatName" type="text" required oninput="updateWaFormHref()" placeholder="Örn: Pamuk" class="w-full px-3.5 py-2.5 rounded-xl bg-white border border-[#C7A5B0] focus:border-[#7A3B4E] focus:outline-none text-sm" />
+              </div>
+              <div>
+                <label class="block text-xs font-bold text-[#2B1A20] mb-1.5" data-i18n="lblCity">Şehir</label>
+                <input id="inqCity" type="text" required oninput="updateWaFormHref()" placeholder="Örn: Ankara" class="w-full px-3.5 py-2.5 rounded-xl bg-white border border-[#C7A5B0] focus:border-[#7A3B4E] focus:outline-none text-sm" />
+              </div>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-3.5">
+              <div>
+                <label class="block text-xs font-bold text-[#2B1A20] mb-1.5" data-i18n="lblWeightInq">Güncel Kilo (kg)</label>
+                <input id="inqWeight" type="text" required oninput="updateWaFormHref()" placeholder="Örn: 3.2 kg" class="w-full px-3.5 py-2.5 rounded-xl bg-white border border-[#C7A5B0] focus:border-[#7A3B4E] focus:outline-none text-sm" />
+              </div>
+              <div>
+                <label class="block text-xs font-bold text-[#2B1A20] mb-1.5" data-i18n="lblDiagnosis">Teşhis / Şüphe Tipi</label>
+                <select id="inqType" onchange="updateWaFormHref()" class="w-full px-3.5 py-2.5 rounded-xl bg-white border border-[#C7A5B0] focus:border-[#7A3B4E] focus:outline-none text-sm">
+                  <option value="Islak FIP">Islak FIP</option>
+                  <option value="Kuru FIP">Kuru FIP</option>
+                  <option value="Nörolojik FIP">Nörolojik FIP</option>
+                  <option value="Oküler FIP">Oküler FIP</option>
+                  <option value="Henüz Netleşmedi">Henüz Netleşmedi</option>
+                </select>
+              </div>
+            </div>
+
+            <div>
+              <label class="block text-xs font-bold text-[#2B1A20] mb-1.5" data-i18n="lblNotes">Kısa Notunuz</label>
+              <textarea id="inqNotes" rows="3" oninput="updateWaFormHref()" placeholder="İştah durumu, ateş veya veterinerinizin paylaştığı notlar..." class="w-full px-3.5 py-2.5 rounded-xl bg-white border border-[#C7A5B0] focus:border-[#7A3B4E] focus:outline-none text-sm"></textarea>
+            </div>
+
+            <a id="waSubmitAnchor" href="https://wa.me/905438211506?text=Merhaba%20SHIRA%20Destek%20Ekibi" target="_blank" rel="noopener noreferrer" onclick="return handleWaAnchorClick(event)" style="background-color:#5C2C3B;color:#FFFFFF;" class="w-full btn-velvet-primary text-white font-bold text-sm py-3.5 rounded-2xl flex items-center justify-center gap-2 cursor-pointer">
+              <span class="text-white font-bold" data-i18n="btnSendForm">WhatsApp Üzerinden İlet</span>
+              <svg class="w-4 h-4 text-white" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M14 5l7 7m0 0l-7 7m7-7H3"/></svg>
+            </a>
+          </form>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ALT BİLGİ (FOOTER) -->
+  <footer class="relative z-10 mt-10 border-t border-[#E5CED4] bg-[#FCF9FA] pointer-events-auto">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 py-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-[#7B5A66]">
+      <div class="flex items-center gap-2">
+        <span class="w-9 h-9 rounded-full flex items-center justify-center shrink-0 pointer-events-none">
+          <svg class="w-full h-full pointer-events-none" viewBox="0 0 200 200" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+            <defs>
+              <mask id="footerRingMask">
+                <rect x="0" y="0" width="200" height="200" fill="white"/>
+                <circle cx="100" cy="100" r="64" fill="black"/>
+              </mask>
+            </defs>
+            <circle cx="100" cy="100" r="96" fill="#6A3143" stroke="#D9A7B4" stroke-width="3"/>
+            <g mask="url(#footerRingMask)" stroke="#FBF2F5" stroke-width="0.95" stroke-opacity="0.65">
+              <circle cx="100" cy="100" r="88"/>
+              <circle cx="100" cy="100" r="76"/>
+              <line x1="100" y1="4" x2="17" y2="52"/><line x1="100" y1="4" x2="183" y2="52"/>
+              <line x1="100" y1="4" x2="4" y2="100"/><line x1="100" y1="4" x2="196" y2="100"/>
+              <line x1="100" y1="196" x2="17" y2="148"/><line x1="100" y1="196" x2="183" y2="148"/>
+              <line x1="17" y1="52" x2="183" y2="148"/><line x1="183" y1="52" x2="17" y2="148"/>
+            </g>
+            <circle cx="100" cy="100" r="64" fill="#8A465A" stroke="#FBF2F5" stroke-width="2"/>
+            <g stroke="#FFFFFF" stroke-width="1.35" opacity="0.95">
+              <polygon points="100,48 145,74 145,126 100,152 55,126 55,74"/>
+              <polygon points="100,48 145,126 55,126"/>
+              <polygon points="100,152 145,74 55,74"/>
+              <line x1="100" y1="48" x2="100" y2="152"/>
+              <line x1="55" y1="74" x2="145" y2="126"/>
+              <line x1="145" y1="74" x2="55" y2="126"/>
+            </g>
+            <g stroke="#FBF2F5" stroke-width="1.3" fill="rgba(255,255,255,0.28)">
+              <circle cx="100" cy="100" r="13"/>
+              <circle cx="100" cy="74" r="13"/>
+              <circle cx="122.5" cy="87" r="13"/>
+              <circle cx="122.5" cy="113" r="13"/>
+              <circle cx="100" cy="126" r="13"/>
+              <circle cx="77.5" cy="113" r="13"/>
+              <circle cx="77.5" cy="87" r="13"/>
+              <circle cx="100" cy="48" r="13"/>
+              <circle cx="145" cy="74" r="13"/>
+              <circle cx="145" cy="126" r="13"/>
+              <circle cx="100" cy="152" r="13"/>
+              <circle cx="55" cy="126" r="13"/>
+              <circle cx="55" cy="74" r="13"/>
+            </g>
+          </svg>
+        </span>
+        <span class="font-serif font-bold text-base text-[#2B1A20] tracking-wide">SHIRA</span>
+        <span>•</span>
+        <span class="font-semibold text-[#5C2C3B]">shirafip.com</span>
+        <span>•</span>
+        <span data-i18n="footerTag">FIP Bilgilendirme ve Topluluk Dayanışma Portalı</span>
+      </div>
+      <p class="text-center sm:text-right max-w-md" data-i18n="footerDisclaimer">
+        Bu platform bilgilendirme ve topluluk dayanışması amacıyla hazırlanmıştır; profesyonel veteriner hekim muayenesi ve teşhisinin yerine geçmez.
+      </p>
+    </div>
+  </footer>
+
+  <!-- BİLDİRİM MESAJ KUTUSU -->
+  <div id="toastBox" style="background-color:#5C2C3B;color:#FFFFFF;" class="fixed bottom-5 right-5 z-50 hidden max-w-xs bg-[#5C2C3B] text-white px-4 py-3 rounded-2xl shadow-2xl border border-white/25 text-xs font-semibold pointer-events-none"></div>
+
+  <script>
+    // =========================================================
+    // DURUM YÖNETİMİ & İKİ DİLLİ (TR / EN) SÖZLÜK
+    // =========================================================
+    let currentLang = 'tr';
+    let currentRate = 8; // mg/kg
+    let currentFormulation = 'liquid20'; // 'liquid20' | 'tab35'
+    let activeZone = 1;
+
+    const translations = {
+      tr: {
+        brandSubtitle: "Bilimsel FIP Rehberi & Topluluk Desteği",
+        topCenterSlogan: "“Her Patide Umut, Her Adımda Bilim”",
+        topCenterTagline: "FIP BİLGİLENDİRME VE TOPLULUK DAYANIŞMA PORTALI",
+        navHome: "Ana Sayfa",
+        navScience: "Bilimsel Arka Plan",
+        navCalc: "Doz Hesaplayıcı",
+        navGuide: "Enjeksiyon Haritası",
+        navPrecautions: "Önemli Uyarılar",
+        navFaq: "SSS",
+        navContact: "İletişim",
+        quickSupport: "SHIRA Destek",
+        heroBadge: "Bilimsel Bilgilendirme & Topluluk Dayanışma Portalı",
+        heroTitle: "Bilimin Işığında\nŞefkatle İyileşen Canlar İçin",
+        heroDesc: "FIP (Feline Infectious Peritonitis) teşhisi konulan patili dostlarımız için güncel veteriner literatürüne dayalı 84 günlük protokol rehberi, hassas doz hesaplayıcı ve 7/24 topluluk dayanışması.",
+        heroCtaCalc: "Doz Hesaplayıcıyı Aç",
+        heroCtaScience: "Bilimsel Arka Planı İncele",
+        protoOverview: "STANDART PROTOKOL ÖZETİ",
+        protoDuration: "84 Gün / 12 Hafta",
+        wetFormShort: "Islak Form",
+        dryFormShort: "Kuru Form",
+        neuroFormShort: "Nöro / Oküler",
+        protoNote: "* Her kediye özel klinik tablo, kan değerleri (A/G oranı, globulin, hematokrit) ve veteriner hekim değerlendirmesi esastır.",
+        card1Title: "110+ Yayın & Bilimsel Temel",
+        card1Desc: "GS-441524 ve EIDD-2801 üzerine hakemli veteriner çalışmaları ve akademik makale bağlantıları.",
+        card2Title: "Flakon & Oral Tablet",
+        card2Desc: "20 mg/ml (7 ml) Flakon ve 35 mg (45 Tablet) kutular için 84 günlük hassas planlama ve PNG doz kartı.",
+        cardPrecTitle: "Dikkat Edilmesi Gerekenler",
+        cardPrecDesc: "Birlikte kullanılmaması önerilen ilaç grupları ve süreçte kaçınılması gereken uygulamalar.",
+        card3Title: "Topluluk Dayanışma Ağı",
+        card3Desc: "Deneyimli gönüllüler ve hızlı WhatsApp desteği ile bilimsel bilgilendirme ve protokol takibi.",
+        timelineTag: "12 Haftalık Yol Haritası",
+        timelineTitle: "84 Günlük Protokol ve Gözlem Aşamaları",
+        timelineBadge: "12 Hafta Protokol + 12 Hafta Gözlem",
+        week14Badge: "1 – 4. Haftalar",
+        week14Title: "Klinik Stabilizasyon",
+        week14Desc: "Ateşin düşmesi, iştahın geri dönmesi ve efüzyonlu vakalarda karın/göğüs sıvısının gerilemeye başlaması izlenir. 4. hafta sonunda ilk kontrol kan tahlili yapılır.",
+        week58Badge: "5 – 8. Haftalar",
+        week58Title: "Bağışıklık Toparlanması",
+        week58Desc: "Haftalık tartımlarla artan kiloya göre doz güncellenir. 8. hafta tahlillerinde Albümin/Globulin (A/G) oranının yükselmesi ve aneminin düzelmesi hedeflenir.",
+        week912Badge: "9 – 12. Haftalar",
+        week912Title: "Tam Baskılama & Gözlem",
+        week912Desc: "84. gün final hemogram ve biyokimya değerlerinin referans aralıklara oturmasıyla uygulama tamamlanır ve 84 günlük ilaçsız gözlem süreci başlar.",
+        sciTag: "Moleküler Mekanizma & Hakemli Literatür",
+        sciTitle: "GS-441524 ve EIDD-2801 (Molnupiravir) Bilimsel Temeli",
+        sciIntro: "Feline Infectious Peritonitis (FIP), kedi koronavirüsünün (FCoV) makrofajlar içinde çoğalabilme yeteneği kazanacak şekilde mutasyona uğramasıyla gelişen sistemik bir hastalıktır. Günümüz veteriner literatüründe iki ana nükleozid analogu grubu öne çıkmaktadır: viral RNA zincir sonlandırıcı mekanizmayla çalışan GS-441524 ve viral RNA mutagenezi (error catastrophe) yoluyla etki gösteren EIDD-2801 (Molnupiravir).",
+        gsMechBadge: "Adenozin Nükleozid Analogu",
+        gsCardTitle: "GS-441524: Zincir Sonlandırma (RdRp İnhibisyonu)",
+        gsCardDesc: "UC Davis'ten Dr. Niels C. Pedersen ve ekibinin öncü çalışmalarıyla literatüre kazandırılan GS-441524, hücre içinde aktif trifosfat formuna dönüşerek viral RNA bağımlı RNA polimeraz (RdRp) enzimini hedefler ve viral RNA zincir uzamasını erken sonlandırır.",
+        gsBullet1: "84 Günlük Standart Döngü: 12 haftalık kesintisiz protokol bağışıklık sisteminin virüsü tamamen baskılamasını sağlar.",
+        gsBullet2: "Bariyer Geçişi: Nörolojik ve oküler vakalarda 10–12 mg/kg düzeyinde kan-beyin ve kan-göz bariyerini aşar.",
+        eiddMechBadge: "Ribonükleozid Analogu • Aktif Metabolit: EIDD-1931",
+        eiddCardTitle: "EIDD-2801: Viral Hata Felaketi (RNA Mutagenezi)",
+        eiddCardDesc: "Oral alım sonrası hızla aktif metaboliti EIDD-1931'e (β-D-N4-hidroksisitidin) dönüşen EIDD-2801, viral RNA kopyalanması sırasında sitidin veya üridin gibi eşleşerek virüs genomunda biriken kopyalama hataları (error catastrophe) oluşturur ve virüsün canlılığını ortadan kaldırır.",
+        eiddBullet1: "Kurtarma (Rescue) & Birincil Protokol: GS-441524 sonrası nüks eden veya direnç geliştiren vakalarda yüksek başarıyla kullanılır.",
+        eiddBullet2: "Yüksek Oral Biyoyararlanım: Sindirim sisteminden etkin emilim göstererek enjeksiyon stresini ortadan kaldırır.",
+        litTag: "Doğrudan Akademik Kaynaklar",
+        litTitle: "GS-441524 ve EIDD-2801 Hakkındaki Bilimsel Makaleler",
+        litHint: "Makaleleri incelemek için bağlantılara tıklayın",
+        gsPapersHeader: "GS-441524 Klinik & Preklinik Çalışmaları",
+        eiddPapersHeader: "EIDD-2801 (Molnupiravir / EIDD-1931) Klinik Çalışmaları",
+        paperGs1Note: "Doğal yollarla FIP gelişen kedilerde GS-441524'ün etkinliğini, güvenliğini ve 84 günlük protokol temelini ortaya koyan ilk kapsamlı UC Davis saha çalışması.",
+        paperGs2Note: "GS-441524'ün kedi makrofaj kültürlerinde ve deneysel FIP enfeksiyon modellerinde viral replikasyonu durdurma mekanizmasını kanıtlayan temel mikrobiyoloji çalışması.",
+        paperGs3Note: "Nörolojik ve oküler tutulumlu FIP vakalarında yüksek doz GS-441524 uygulamasının kan-beyin bariyeri geçişini ve uzun dönem klinik başarısını değerlendiren çalışma.",
+        paperEidd1Note: "Doğal yollarla FIP gelişen kedilerde oral EIDD-2801 (Molnupiravir) tedavisinin klinik etkinliğini, dozaj protokolünü ve güvenlik profilini değerlendiren hakemli klinik araştırma.",
+        paperEidd2Note: "FIP teşhisi konulan kedilerde oral Molnupiravir protokolünün remisyon oranlarını, hematolojik iyileşme parametrelerini ve tedavi yanıtını inceleyen klinik çalışma.",
+        paperEidd3Note: "Kedi FIP tedavisinde oral EIDD-2801 (Molnupiravir) kullanımına ilişkin saha verilerini, doz uygulamalarını ve klinik takip bulgularını derleyen kapsamlı rapor.",
+        readPaperBtn: "Makaleyi Aç ↗",
+        calcTag: "Kişiselleştirilmiş Planlama",
+        calcTitle: "SHIRA Günlük Doz Hesaplayıcı",
+        calcSub: "Kedinizin güncel ağırlığını ve klinik formunu seçerek günlük miktarı anında hesaplayın.",
+        weightLabel: "1. Kedinizin Güncel Ağırlığı (kg)",
+        formLabel: "2. FIP Klinik Formu Seçiniz",
+        formWet: "Islak Form",
+        formWetDesc: "Karın/göğüs sıvı birikimi",
+        formDry: "Kuru Form",
+        formDryDesc: "Granülom, ateş, kilo kaybı",
+        formNeuro: "Nöro / Oküler",
+        formNeuroDesc: "Denge kaybı, üveit",
+        concLabel: "3. SHIRA Formülasyon Tipi",
+        concLiquid: "Sıvı Flakon",
+        concTab35: "Oral Tablet Kutusu",
+        resHeader: "Günlük Hesaplanan Doz",
+        resSubHeader: "24 Saatte Bir Uygulama",
+        resSubHeaderTablet: "12 Saatte Bir Uygulama (Günde 2 Kez)",
+        dailyMgLabel: "Günlük Etken Madde",
+        singleDoseTabLabel: "Tek Seferlik Doz (12 Saatte 1)",
+        dailyMlLabel: "Günlük Enjeksiyon Miktarı",
+        dailyTabLabel: "Günlük Toplam (24 Saat)",
+        tabScaleTitle: "2. Tablet Kilo Skalası (12 Saatte 1 Verilir)",
+        tabTwiceBadge: "Günde 2 Kez",
+        weeklyEstimate: "7 Günlük (Haftalık) İhtiyaç:",
+        total84Label: "84 Günlük Toplam İhtiyaç:",
+        protocolTipTitle: "Uygulama Saati Kuralı:",
+        protocolTipVal: "Her gün aynı saatte (±30 dk)",
+        protocolTipValTablet: "Sabah - Akşam 12 saat arayla",
+        shareWaBtn: "Doz Kartı Oluştur ve Paylaş (PNG)",
+        calcDisclaimer: "Uyarı: Kediniz kilo aldıkça (özellikle yavru kedilerde haftalık tartım ile) doz miktarı yeniden hesaplanmalıdır. Doz düşürülmesi önerilmez.",
+        guideTag: "Deri Altı (Subkutan) Uygulama",
+        guideTitle: "6 Noktalı Enjeksiyon Rotasyon Haritası",
+        guideSub: "Aynı bölgeye üst üste enjeksiyon yapmaktan kaçınmak ve cilt tahrişini önlemek için harita üzerindeki 1–6 numaralı bölgelere dokunun.",
+        needleTip: "Önerilen İğne: 21G – 23G (Yeşil / Mavi Uç)",
+        svgTopView: "Üstten Görünüm (Sırt & Yan Hatlar)",
+        svgTapHint: "Bölge seçmek için numaraya dokunun",
+        selectedZoneLabel: "Seçili Rotasyon Bölgesi",
+        rotationCycle: "Döngü: 6 günde bir aynı noktaya dönülür",
+        checklistTitle: "Subkutan Uygulama Tekniği & İpuçları",
+        tip1: "Deri Çadırı (Skin Tenting) & 45° Açı: Deriyi başparmak ve işaret parmağıyla nazikçe kaldırarak çadır oluşturun; iğneyi 45° açıyla deri altı boşluğuna yerleştirin ve her gün farklı bir noktaya rotasyon yapın.",
+        tip2: "Steril İğne Değişimi: Flakondan ilacı çektikten sonra, cilde giriş konforu için enjektör ucunu yeni steril bir iğne ucuyla değiştirin.",
+        tip3: "Uygulama Sonrası Temizlik: Uygulama sonrası bölgeyi nemli bir pamukla silerek tüy üzerinde kalan olası damlaları temizleyin.",
+        precTag: "Güvenli Süreç Yönetimi & İlaç Etkileşimleri",
+        precTitle: "Önemli Uyarılar & Kullanılmaması Önerilen İlaçlar",
+        precIntro: "84 günlük antiviral protokolün etkinliğini korumak ve bağışıklık yanıtının baskılanmasını önlemek için süreç boyunca kaçınılması gereken ilaç grupları ve uygulamalar aşağıda özetlenmiştir.",
+        medAvoidBadge: "İlaç & Takviye Uyarıları",
+        medAvoidTitle: "Kullanılmaması Önerilen İlaç ve Takviye Grupları",
+        med1Title: "1. Sistemik Kortikosteroidler (Prednizolon, Deksametazon vb.)",
+        med1Desc: "Bağışıklık sistemini baskılayarak viral temizlenmeyi yavaşlatabildiği için rutin olarak eş zamanlı kullanılmamalıdır. Yalnızca veteriner hekim kontrolünde kısa süreli acil durumlar (şiddetli nefes darlığı/ödem stabilizasyonu) istisnadır.",
+        med2Title: "2. Florokinolon Grubu Antibiyotikler (Enrofloksasin / Baytril, Marbofloksasin, Pradofloksasin)",
+        med2Desc: "Merkezi sinir sistemi yan etki riski ve kan-beyin bariyeri hassasiyeti nedeniyle nörolojik bulgu riski taşıyan FIP vakalarında zorunlu olmadıkça tercih edilmemelidir.",
+        med3Title: "3. L-Lizin (L-Lysine) Takviyeleri",
+        med3Desc: "Arjinin antagonisti yapısı nedeniyle koronavirüs replikasyon dinamiklerinde önerilmez; içerik listesinde L-Lizin bulunan macun ve takviyelere süreç boyunca ara verilmelidir.",
+        med4Title: "4. Bağışıklık Baskılayıcı İlaçlar (Siklosporin vb.)",
+        med4Desc: "Antiviral protokolle hedeflenen hücresel bağışıklık yanıtını zayıflatacağı için kullanılmamalıdır.",
+        pracAvoidBadge: "Protokol & Yaşam Düzeni",
+        pracAvoidTitle: "Tedavi Sürecinde Kaçınılması Gereken Uygulamalar",
+        prac1Title: "1. Rutin Kısırlaştırma, Zorunlu Olmayan Cerrahi İşlemler ve Aşılamalar",
+        prac1Desc: "84 günlük tedavi ve takip eden 84 günlük gözlem süreci tamamlanana kadar rutin kısırlaştırma (spaying/neutering), zorunlu olmayan cerrahi işlemler ve aşılamaların ertelenmesi önerilir. Acil durumlarda veteriner hekim değerlendirmesi esastır.",
+        prac2Title: "2. Doz Atlama veya Uygulama Saatini Kaydırma (> ±30 dk)",
+        prac2Desc: "Enjeksiyonlarda 24 saatte bir (±30 dk), oral tabletlerde ise 12 saatte bir (±30 dk) düzeni korunmalıdır. Dozun atlanması veya ±30 dakikanın üzerinde kaydırılması viral direnç riskini artırır.",
+        prac3Title: "3. İyileşme Görülünce 84 Günlük Döngüyü Erken Bırakma",
+        prac3Desc: "İlk haftalarda ateş düşüp iştah ve enerji düzelse bile virüs tamamen temizlenmemiştir. 84 gün tamamlanmadan ve son kan tahlilleri görülmeden uygulama kesilmemelidir.",
+        prac4Title: "4. Haftalık Kilo Artışına Rağmen Sabit Dozda Kalma",
+        prac4Desc: "Kedi kilo aldıkça mg/kg oranı düşeceğinden haftalık tartım yapılmadan sabit dozla devam edilmemeli, artan kiloya göre doz güncellenmelidir.",
+        faqTag: "Merak Edilenler & Protokol Rehberi",
+        faqMainTitle: "Sıkça Sorulan Sorular (SSS)",
+        faqMainSub: "84 günlük protokol süreci, haftalık kilo takibi, uygulama saati disiplini, oral tabletlerde açlık süresi, saklama koşulları ve kan tahlili kontrolleri hakkında en sık sorulan sorular.",
+        faq1Q: "1. 84 günlük (12 haftalık) protokol neden erken kesilmemelidir?",
+        faq1A: "İlk haftalarda ateşin düşmesi ve iştahın geri dönmesi klinik iyileşmenin başladığını gösterir; ancak virüsün makrofaj rezervuarlarından tamamen temizlenmesi ve bağışıklık sisteminin kalıcı kontrol sağlaması için kesintisiz 84 günlük (12 haftalık) uygulama gereklidir. Erken kesilen uygulamalarda nüks (relaps) riski yükselir. 84. gün kan tahlilleri uygun bulunduğunda uygulama tamamlanır ve 84 günlük ilaçsız gözlem süreci başlar.",
+        faq2Q: "2. Kedim kilo aldıkça haftalık tartım ve doz yeniden hesaplaması nasıl yapılır?",
+        faq2A: "Özellikle gelişme çağındaki yavru kediler ve iştahı açılıp hızla kilo alan kediler haftada bir düzenli olarak tartılmalı, artan kiloya göre günlük doz yeniden hesaplanmalıdır. Geçici sıvı atılımı veya kısa süreli kilo dalgalanmalarında ise doz kesinlikle düşürülmez.",
+        faq3Q: "3. ±30 dakika uygulama saati kuralı neden önemlidir ve gecikme olursa ne yapılmalıdır?",
+        faq3A: "Kandaki etken madde düzeyinin sabit kalması için uygulamaların her gün aynı saatte (±30 dakikalık tolerans aralığında) yapılması gerekir. Nadiren birkaç saatlik gecikme yaşanırsa doz hatırlandığı anda uygulanmalı ve sonraki günlerin saatleri kademeli olarak orijinal saate geri çekilmelidir; hiçbir zaman çift doz uygulanmaz.",
+        faq4Q: "4. Oral tablet kullanımında açlık penceresi (beslenmeden 30 dk önce ve sonra) nasıl uygulanır?",
+        faq4A: "Oral tabletlerin sindirim sisteminden maksimum düzeyde emilebilmesi için uygulamadan 30 dakika önce ve 30 dakika sonra mama verilmemesi (mide boşken uygulanması) önerilir. Su tüketiminde bir kısıtlama yoktur; tablet yutturulduktan sonra arkasından 2–3 ml su içirilmesi yemek borusundan rahat geçiş sağlar.",
+        faq5Q: "5. Saklama koşulları nelerdir? Oda sıcaklığı yeterli midir, soğuk zincir gerekir mi?",
+        faq5A: "Flakon ve oral tabletler oda sıcaklığında, doğrudan güneş ışığından korunarak serin ve kuru bir dolap içinde muhafaza edilmelidir. Buzdolabı veya soğuk zincir gerektirmez; aşırı soğuk ortam sıvı formülasyonlarda kristalleşmeye yol açabilir.",
+        faq6Q: "6. 4., 8. ve 12. haftalarda önerilen kan tahlilleri ve takip değerleri nelerdir?",
+        faq6A: "4., 8. ve 12. haftalarda Tam Kan Sayımı (CBC) ve biyokimya panelleri kontrol edilir. Özellikle Albümin/Globulin (A/G) oranının 0.6–0.8 bandının üzerine yükselmesi, yüksek seyreden total protein ve globulin değerlerinin düşmesi, hematokrit (HCT) ile lenfosit değerlerinin normale dönmesi ve organ enzimlerinin (ALT, AST, bilirubin) dengelenmesi beklenir.",
+        contactTag: "7/24 Bilimsel Bilgilendirme & Topluluk Dayanışması",
+        contactTitle: "SHIRA Doğrudan Destek Hattı",
+        contactDesc: "FIP teşhisi sonrası zaman kaybetmeden doğru bilgiye ulaşmak çok önemlidir. Bilimsel bilgilendirme, doz hesaplama rehberliği ve topluluk dayanışması için doğrudan WhatsApp üzerinden bize ulaşabilirsiniz.",
+        waDirectLabel: "Resmi WhatsApp İletişim Kanalı",
+        waChannelName: "0543 821 15 06 (@shirafip)",
+        waStartChat: "WhatsApp Sohbeti Başlat",
+        formHeader: "Hızlı Ön Değerlendirme Mesajı",
+        formSub: "Bilgileri doldurarak tek dokunuşla yapılandırılmış WhatsApp mesajı oluşturabilirsiniz.",
+        lblOwnerName: "Adınız",
+        lblPhone: "Telefon Numaranız",
+        lblCatName: "Kedinizin Adı",
+        lblCity: "Şehir",
+        lblWeightInq: "Güncel Kilo (kg)",
+        lblDiagnosis: "Teşhis / Şüphe Tipi",
+        lblNotes: "Kısa Notunuz",
+        btnSendForm: "WhatsApp Üzerinden İlet",
+        footerTag: "FIP Bilgilendirme ve Topluluk Dayanışma Portalı",
+        footerDisclaimer: "Bu platform bilgilendirme ve topluluk dayanışması amacıyla hazırlanmıştır; profesyonel veteriner hekim muayenesi ve teşhisinin yerine geçmez."
+      },
+      en: {
+        brandSubtitle: "Scientific FIP Guidance & Community Support",
+        topCenterSlogan: "“Hope in Every Paw, Science in Every Step”",
+        topCenterTagline: "FIP INFORMATION & COMMUNITY SOLIDARITY PORTAL",
+        navHome: "Home",
+        navScience: "Scientific Background",
+        navCalc: "Dose Calculator",
+        navGuide: "Injection Map",
+        navPrecautions: "Precautions",
+        navFaq: "FAQ",
+        navContact: "Contact",
+        quickSupport: "SHIRA Support",
+        heroBadge: "Scientific Information & Community Solidarity Portal",
+        heroTitle: "Guided by Science\nDedicated to Healing Lives",
+        heroDesc: "An 84-day evidence-based protocol guide, precision dosage calculator, and 24/7 community support for cats diagnosed with Feline Infectious Peritonitis (FIP).",
+        heroCtaCalc: "Open Dose Calculator",
+        heroCtaScience: "Explore Scientific Basis",
+        protoOverview: "STANDARD PROTOCOL SUMMARY",
+        protoDuration: "84 Days / 12 Weeks",
+        wetFormShort: "Wet Form",
+        dryFormShort: "Dry Form",
+        neuroFormShort: "Neuro / Ocular",
+        protoNote: "* Individual clinical signs, bloodwork (A/G ratio, globulin, hematocrit), and veterinary supervision remain essential.",
+        card1Title: "110+ Studies & Scientific Basis",
+        card1Desc: "Peer-reviewed veterinary studies and academic citation links on GS-441524 and EIDD-2801.",
+        card2Title: "Vial & Oral Tablet Plan",
+        card2Desc: "84-day precision calculation for 20 mg/ml (7 ml) vials and 35 mg (45-tablet) boxes plus PNG dose card.",
+        cardPrecTitle: "Precautions & Contraindications",
+        cardPrecDesc: "Medications to avoid concurrently and practices to postpone during treatment.",
+        card3Title: "Community Solidarity Network",
+        card3Desc: "Experienced volunteers and rapid WhatsApp assistance for scientific guidance and protocol tracking.",
+        timelineTag: "12-Week Roadmap",
+        timelineTitle: "84-Day Protocol & Observation Phases",
+        timelineBadge: "12 Weeks Protocol + 12 Weeks Observation",
+        week14Badge: "Weeks 1 – 4",
+        week14Title: "Clinical Stabilization",
+        week14Desc: "Fever subsides, appetite returns, and effusions begin resolving. The first follow-up CBC and biochemistry panel is performed at the end of week 4.",
+        week58Badge: "Weeks 5 – 8",
+        week58Title: "Immune Recovery",
+        week58Desc: "Weekly weigh-ins guide upward dosage adjustments. Week 8 bloodwork checks for rising Albumin/Globulin (A/G) ratio and resolving anemia.",
+        week912Badge: "Weeks 9 – 12",
+        week912Title: "Consolidation & Observation",
+        week912Desc: "Following normalized day-84 bloodwork, administration concludes and an 84-day drug-free observation phase begins.",
+        sciTag: "Molecular Mechanism & Peer-Reviewed Literature",
+        sciTitle: "Scientific Basis of GS-441524 & EIDD-2801 (Molnupiravir)",
+        sciIntro: "Feline Infectious Peritonitis (FIP) arises when feline coronavirus (FCoV) mutates to replicate efficiently inside macrophages. Modern veterinary literature highlights two primary nucleoside analog classes: GS-441524 (RdRp viral RNA chain terminator) and EIDD-2801 / Molnupiravir (which induces viral RNA mutagenesis / error catastrophe).",
+        gsMechBadge: "Adenosine Nucleoside Analog",
+        gsCardTitle: "GS-441524: Chain Termination (RdRp Inhibition)",
+        gsCardDesc: "Pioneered by Dr. Niels C. Pedersen and colleagues at UC Davis, GS-441524 converts intracellularly into its active triphosphate form, targeting viral RNA-dependent RNA polymerase (RdRp) to terminate viral RNA chain elongation.",
+        gsBullet1: "84-Day Standard Cycle: A continuous 12-week protocol enables the cat's immune system to clear the virus completely.",
+        gsBullet2: "Barrier Penetration: At 10–12 mg/kg, it crosses the blood-brain and blood-ocular barriers in neurological and ocular cases.",
+        eiddMechBadge: "Ribonucleoside Analog • Active Metabolite: EIDD-1931",
+        eiddCardTitle: "EIDD-2801: Viral Error Catastrophe (RNA Mutagenesis)",
+        eiddCardDesc: "Rapidly converted after oral administration into its active metabolite EIDD-1931 (β-D-N4-hydroxycytidine), EIDD-2801 pairs as either cytidine or uridine during viral RNA replication, inducing lethal mutagenesis (error catastrophe) in the viral genome.",
+        eiddBullet1: "Rescue & First-Line Protocol: Demonstrated high efficacy in cats relapsing or showing resistance after GS-441524 therapy.",
+        eiddBullet2: "High Oral Bioavailability: Absorbed efficiently via the gastrointestinal tract, eliminating daily injection stress.",
+        litTag: "Direct Academic Sources",
+        litTitle: "Peer-Reviewed Articles on GS-441524 & EIDD-2801",
+        litHint: "Click any link to view the published study",
+        gsPapersHeader: "GS-441524 Clinical & Preclinical Studies",
+        eiddPapersHeader: "EIDD-2801 (Molnupiravir / EIDD-1931) Clinical Studies",
+        paperGs1Note: "Landmark UC Davis field trial establishing the efficacy, safety, and 84-day protocol foundation of GS-441524 in naturally occurring FIP.",
+        paperGs2Note: "Foundational microbiology study proving GS-441524 inhibition of FIPV replication in feline macrophages and experimental infection models.",
+        paperGs3Note: "Clinical study evaluating blood-brain barrier penetration and long-term remission with higher-dose GS-441524 in neurological and ocular FIP.",
+        paperEidd1Note: "Peer-reviewed clinical study evaluating the efficacy, dosing protocol, and safety profile of oral EIDD-2801 (Molnupiravir) therapy in cats with naturally occurring FIP.",
+        paperEidd2Note: "Clinical study examining remission rates, hematological recovery parameters, and treatment response of oral Molnupiravir protocols in cats diagnosed with FIP.",
+        paperEidd3Note: "Comprehensive clinical report compiling field data, dosing applications, and clinical follow-up findings for oral EIDD-2801 (Molnupiravir) in feline FIP treatment.",
+        readPaperBtn: "Open Study ↗",
+        calcTag: "Personalized Planning",
+        calcTitle: "SHIRA Daily Dose Calculator",
+        calcSub: "Select your cat's current weight and clinical form to calculate the daily requirement instantly.",
+        weightLabel: "1. Cat's Current Weight (kg)",
+        formLabel: "2. Select FIP Clinical Form",
+        formWet: "Wet Form",
+        formWetDesc: "Abdominal/pleural effusion",
+        formDry: "Dry Form",
+        formDryDesc: "Granulomas, fever, weight loss",
+        formNeuro: "Neuro / Ocular",
+        formNeuroDesc: "Ataxia, uveitis, iris change",
+        concLabel: "3. SHIRA Formulation Type",
+        concLiquid: "Liquid Vial",
+        concTab35: "Oral Tablet Box",
+        resHeader: "Calculated Daily Dose",
+        resSubHeader: "Administer Every 24 Hours",
+        resSubHeaderTablet: "Every 12 Hours (Twice Daily)",
+        dailyMgLabel: "Daily Active Ingredient",
+        singleDoseTabLabel: "Single Dose (Every 12h)",
+        dailyMlLabel: "Daily Injection Amount",
+        dailyTabLabel: "Daily Total (24 Hours)",
+        tabScaleTitle: "2. Tablet Weight Tiers (Given Every 12h)",
+        tabTwiceBadge: "Twice Daily",
+        weeklyEstimate: "7-Day (Weekly) Requirement:",
+        total84Label: "84-Day Total Requirement:",
+        protocolTipTitle: "Timing Rule:",
+        protocolTipVal: "Same time every day (±30 min)",
+        protocolTipValTablet: "Morning & Evening (12h apart)",
+        shareWaBtn: "Create & Share Dose Card (PNG)",
+        calcDisclaimer: "Note: Recalculate dosage weekly as your cat gains weight. Never reduce the dose during temporary weight fluctuations.",
+        guideTag: "Subcutaneous Administration",
+        guideTitle: "6-Point Injection Rotation Map",
+        guideSub: "Tap zones 1–6 on the feline silhouette to rotate injection sites daily and prevent localized skin irritation.",
+        needleTip: "Recommended Needle: 21G – 23G",
+        svgTopView: "Dorsal View (Back & Lateral Flanks)",
+        svgTapHint: "Tap any numbered zone to inspect",
+        selectedZoneLabel: "Selected Rotation Zone",
+        rotationCycle: "Cycle: Return to the same spot every 6 days",
+        checklistTitle: "Subcutaneous Injection Technique & Tips",
+        tip1: "Skin Tenting & 45° Angle: Gently tent the loose skin between thumb and forefinger, insert at a 45° angle into the subcutaneous pocket, and rotate sites daily.",
+        tip2: "Fresh Sterile Needle: After drawing from the vial, switch to a fresh sterile needle tip for smoother, more comfortable skin entry.",
+        tip3: "Post-Injection Wipe: Gently wipe the fur with a damp cotton pad afterward to remove any residual droplets on the coat.",
+        precTag: "Safe Protocol Management & Drug Interactions",
+        precTitle: "Precautions & Medications to Avoid",
+        precIntro: "To protect the efficacy of the 84-day antiviral protocol and prevent immune suppression, review the medication classes and procedures to avoid below.",
+        medAvoidBadge: "Medication & Supplement Warnings",
+        medAvoidTitle: "Medications & Supplements to Avoid Concurrently",
+        med1Title: "1. Systemic Corticosteroids (Prednisolone, Dexamethasone, etc.)",
+        med1Desc: "Routine concurrent use should be avoided as systemic steroids suppress immune clearance, except for short-term emergency use strictly under veterinary supervision.",
+        med2Title: "2. Fluoroquinolone Antibiotics (Enrofloxacin / Baytril, Marbofloxacin, Pradofloxacin)",
+        med2Desc: "Should be avoided unless strictly necessary due to potential central nervous system side effects and blood-brain barrier sensitivity in FIP patients.",
+        med3Title: "3. L-Lysine Supplements",
+        med3Desc: "Due to its arginine-antagonist profile, L-Lysine pastes and supplements are not recommended and should be discontinued during the protocol.",
+        med4Title: "4. Immunosuppressive Drugs (Cyclosporine, etc.)",
+        med4Desc: "Should not be administered as they blunt the cellular immune response required alongside antiviral therapy.",
+        pracAvoidBadge: "Protocol & Daily Care",
+        pracAvoidTitle: "Practices to Avoid During Treatment",
+        prac1Title: "1. Routine Spay/Neuter, Elective Surgery, and Non-Essential Vaccinations",
+        prac1Desc: "It is recommended to postpone routine spaying/neutering, non-essential surgical procedures, and vaccinations until both the 84-day treatment and the subsequent 84-day observation phase are completed. Veterinary evaluation is essential in emergencies.",
+        prac2Title: "2. Skipping Doses or Shifting Administration Times (> ±30 min)",
+        prac2Desc: "Maintain a strict every-24-hour (±30 min) schedule for injections or every-12-hour (±30 min) schedule for oral tablets. Skipping or shifting doses beyond ±30 minutes increases viral resistance risk.",
+        prac3Title: "3. Stopping the 84-Day Cycle Early When Symptoms Improve",
+        prac3Desc: "Even if fever resolves and appetite returns within the first weeks, viral clearance is incomplete. Never stop prior to completing all 84 days and verifying final bloodwork.",
+        prac4Title: "4. Keeping a Static Dose Despite Weekly Weight Gain",
+        prac4Desc: "Recalculate dosage weekly as your cat gains weight so the mg/kg target does not drop.",
+        faqTag: "Common Questions & Protocol Guide",
+        faqMainTitle: "Frequently Asked Questions (FAQ)",
+        faqMainSub: "Answers to the most common questions regarding the 84-day protocol, weekly weight adjustments, ±30 minute timing rule, fasting window around oral tablets, storage conditions, and bloodwork milestones.",
+        faq1Q: "1. Why must the 84-day (12-week) protocol not be stopped early?",
+        faq1A: "While fever reduction and improved appetite in the first weeks signal clinical recovery, a continuous 84-day (12-week) protocol is required to clear viral reservoirs from macrophages and allow lasting immune control. Stopping early increases relapse risk. Once day-84 bloodwork is satisfactory, administration concludes and an 84-day drug-free observation phase begins.",
+        faq2Q: "2. How should weekly weighing and dose recalculation be done as my cat gains weight?",
+        faq2A: "Growing kittens and cats regaining appetite should be weighed weekly, and the daily dose should be recalculated upward as weight increases. Never reduce the dose due to temporary fluid loss or minor weight dips.",
+        faq3Q: "3. Why is the strict ±30 minute timing rule important and what if a dose is delayed?",
+        faq3A: "To maintain steady systemic levels, doses should be given at the same time each day within a ±30-minute window. If a delay of a few hours occurs, administer as soon as remembered and gradually shift subsequent doses back to the original schedule; never administer a double dose.",
+        faq4Q: "4. How does the fasting window (30 minutes before and after feeding) work for oral tablets?",
+        faq4A: "For optimal gastrointestinal absorption, withhold food for 30 minutes before and 30 minutes after administering oral tablets (give on an empty stomach). Water does not need to be restricted, and offering 2–3 ml of water afterward helps smooth passage.",
+        faq5Q: "5. What are the storage conditions? Is room temperature sufficient or is a cold chain required?",
+        faq5A: "Vials and oral tablets should be stored at room temperature in a cool, dry cabinet protected from direct sunlight. Refrigeration or a cold chain is not required, and excessively cold temperatures may cause crystallization in liquid formulations.",
+        faq6Q: "6. Which blood tests and markers are recommended at Weeks 4, 8, and 12?",
+        faq6A: "Complete Blood Count (CBC) and biochemistry panels are checked at weeks 4, 8, and 12. Key recovery indicators include the Albumin/Globulin (A/G) ratio rising above 0.6–0.8, elevated total protein and globulins normalizing, hematocrit (HCT) and lymphocytes recovering, and liver/bilirubin values stabilizing.",
+        contactTag: "24/7 Scientific Information & Community Solidarity",
+        contactTitle: "SHIRA Direct Support Line",
+        contactDesc: "Reaching accurate information promptly after an FIP diagnosis makes all the difference. Contact us directly on WhatsApp for scientific information, dosage calculation guidance, and community solidarity.",
+        waDirectLabel: "Official WhatsApp Support Channel",
+        waChannelName: "0543 821 15 06 (@shirafip)",
+        waStartChat: "Start WhatsApp Chat",
+        formHeader: "Quick Pre-Assessment Message",
+        formSub: "Fill in your details to generate a structured WhatsApp inquiry in one tap.",
+        lblOwnerName: "Your Name",
+        lblPhone: "Your Phone Number",
+        lblCatName: "Cat's Name",
+        lblCity: "City",
+        lblWeightInq: "Current Weight (kg)",
+        lblDiagnosis: "Diagnosis / Suspected Form",
+        lblNotes: "Brief Notes",
+        btnSendForm: "Send via WhatsApp",
+        footerTag: "FIP Information and Community Solidarity Portal",
+        footerDisclaimer: "This portal provides educational and community support and does not replace professional veterinary examination or diagnosis."
+      }
+    };
+
+    const zoneDetails = {
+      1: {
+        trTitle: "1. Bölge — Sol Omuz Arkası (Skapula Gerisi)",
+        enTitle: "Zone 1 — Behind Left Shoulder (Post-Scapular)",
+        trDesc: "Boyun kökünün hemen gerisinde, sol kürek kemiğinin 2–3 cm yanındaki gevşek deri kıvrımıdır. Deri altı boşluğu geniştir ve kedinin erişip yalaması zordur.",
+        enDesc: "Loose skin fold 2–3 cm lateral to the spine behind the left shoulder blade. Offers generous subcutaneous space and is hard for the cat to lick."
+      },
+      2: {
+        trTitle: "2. Bölge — Sağ Omuz Arkası (Skapula Gerisi)",
+        enTitle: "Zone 2 — Behind Right Shoulder (Post-Scapular)",
+        trDesc: "Sağ kürek kemiğinin hemen arkasındaki gevşek yan bölgedir. Omurga orta hattından en az 2–3 cm sağa doğru açılarak uygulanır.",
+        enDesc: "Loose lateral fold just behind the right shoulder blade. Tent the skin at least 2–3 cm to the right of the spinal midline."
+      },
+      3: {
+        trTitle: "3. Bölge — Sol Orta Sırt (Kaburga Yan Hattı)",
+        enTitle: "Zone 3 — Left Mid-Back (Lateral Thoracic Flank)",
+        trDesc: "Gövdenin orta kısmında, sol kaburga kafesinin üst-yan bölümündeki esnek deri alanıdır. Deri nazikçe çadır gibi kaldırılarak 45° açıyla uygulanır.",
+        enDesc: "Flexible skin area along the upper-left ribcage. Gently tent the skin upward and insert at a shallow 45-degree angle."
+      },
+      4: {
+        trTitle: "4. Bölge — Sağ Orta Sırt (Kaburga Yan Hattı)",
+        enTitle: "Zone 4 — Right Mid-Back (Lateral Thoracic Flank)",
+        trDesc: "Gövdenin orta kısmında, sağ kaburga kafesinin üst-yan bölümüdür. 3. bölgenin simetriğidir ve bir gün sonra dönüşümlü kullanılır.",
+        enDesc: "Upper-right lateral thoracic area, symmetrical to Zone 3, used on the alternating day."
+      },
+      5: {
+        trTitle: "5. Bölge — Sol Arka Yan (Bel Yanı / Lumbar)",
+        enTitle: "Zone 5 — Left Rear Flank (Lumbar Lateral)",
+        trDesc: "Kalça kemiğinin önündeki sol yan boşluk bölgesidir. Ön bölgelerin dinlenmesi için 5. günde tercih edilir.",
+        enDesc: "Left lateral flank cranial to the hip bone. Ideal on Day 5 to allow cranial shoulder zones to rest completely."
+      },
+      6: {
+        trTitle: "6. Bölge — Sağ Arka Yan (Bel Yanı / Lumbar)",
+        enTitle: "Zone 6 — Right Rear Flank (Lumbar Lateral)",
+        trDesc: "Sağ bel yanındaki esnek deri bölgesidir. 6. gün uygulamasından sonra ertesi gün yeniden 1. bölgeye dönülerek döngü tamamlanır.",
+        enDesc: "Flexible skin on the right lumbar flank. Completing Day 6 finishes the rotation before returning to Zone 1."
+      }
+    };
+
+    // =========================================================
+    // SEKME GEÇİŞ FONKSİYONU
+    // =========================================================
+    function switchTab(tabId) {
+      document.querySelectorAll('.tab-panel').forEach(panel => {
+        panel.classList.add('hidden');
+      });
+      const targetPanel = document.getElementById('panel-' + tabId);
+      if (targetPanel) {
+        targetPanel.classList.remove('hidden');
+      }
+
+      document.querySelectorAll('.tab-btn').forEach(btn => {
+        if (btn.getAttribute('data-tab') === tabId) {
+          btn.classList.add('nav-pill-active');
+        } else {
+          btn.classList.remove('nav-pill-active');
+        }
+      });
+
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+
+    // =========================================================
+    // DİL DEĞİŞTİRİCİ (TR <-> EN)
+    // =========================================================
+    function toggleLanguage() {
+      currentLang = currentLang === 'tr' ? 'en' : 'tr';
+      const dict = translations[currentLang];
+
+      document.querySelectorAll('[data-i18n]').forEach(el => {
+        const key = el.getAttribute('data-i18n');
+        if (dict[key]) {
+          if (key === 'heroTitle') {
+            const lines = dict[key].split('\n');
+            el.innerHTML = lines
+              .map(line => `<span class="block leading-[1.2]">${line}</span>`)
+              .join('');
+          } else {
+            el.textContent = dict[key];
+          }
+        }
+      });
+
+      const langLabel = document.getElementById('langLabel');
+      if (langLabel) {
+        langLabel.textContent = currentLang === 'tr' ? 'TR / EN' : 'EN / TR';
+      }
+
+      const defaultWaMsg = currentLang === 'tr'
+        ? 'Merhaba SHIRA, kedim için FIP bilgilendirme almak istiyorum.'
+        : 'Hello SHIRA, I would like to get FIP information for my cat.';
+      const defaultWaUrl = `https://wa.me/905438211506?text=${encodeURIComponent(defaultWaMsg)}`;
+
+      const headerWaBtn = document.getElementById('headerWaSupportBtn');
+      const contactWaBtn = document.getElementById('contactWaChatBtn');
+      if (headerWaBtn) headerWaBtn.setAttribute('href', defaultWaUrl);
+      if (contactWaBtn) contactWaBtn.setAttribute('href', defaultWaUrl);
+
+      selectZone(activeZone);
+      calculateDose();
+      showToast(currentLang === 'tr' ? 'Dil Türkçe olarak ayarlandı.' : 'Language switched to English.');
+    }
+
+    // =========================================================
+    // 6 NOKTALI ENJEKSİYON HARİTASI ETKİLEŞİMİ
+    // =========================================================
+    function selectZone(zoneNum) {
+      activeZone = zoneNum;
+      const data = zoneDetails[zoneNum];
+      if (!data) return;
+
+      for (let i = 1; i <= 6; i++) {
+        const circle = document.getElementById('zone-circle-' + i);
+        const text = document.getElementById('zone-text-' + i);
+        const pulse = document.getElementById('pulse-' + i);
+        const btn = document.getElementById('zbtn-' + i);
+
+        if (i === zoneNum) {
+          if (circle) {
+            circle.setAttribute('fill', '#5C2C3B');
+            circle.setAttribute('stroke', '#FFFFFF');
+            circle.setAttribute('stroke-width', '3');
+          }
+          if (text) text.setAttribute('fill', '#FFFFFF');
+          if (pulse) pulse.setAttribute('opacity', '0.45');
+          if (btn) {
+            btn.style.backgroundColor = '#5C2C3B';
+            btn.style.color = '#FFFFFF';
+            btn.className = 'py-2 rounded-xl bg-[#5C2C3B] text-white font-bold text-xs shadow transition-all cursor-pointer';
+          }
+        } else {
+          if (circle) {
+            circle.setAttribute('fill', '#FFFFFF');
+            circle.setAttribute('stroke', '#5C2C3B');
+            circle.setAttribute('stroke-width', '2');
+          }
+          if (text) text.setAttribute('fill', '#2B1A20');
+          if (pulse) pulse.setAttribute('opacity', '0');
+          if (btn) {
+            btn.style.backgroundColor = '#FFFFFF';
+            btn.style.color = '#2B1A20';
+            btn.className = 'py-2 rounded-xl bg-white text-[#2B1A20] border border-[#5C2C3B]/35 font-semibold text-xs transition-all cursor-pointer';
+          }
+        }
+      }
+
+      const badgeNum = document.getElementById('zoneBadgeNum');
+      const zoneTitle = document.getElementById('zoneTitle');
+      const zoneDesc = document.getElementById('zoneDesc');
+      if (badgeNum) badgeNum.textContent = zoneNum;
+      if (zoneTitle) zoneTitle.textContent = currentLang === 'tr' ? data.trTitle : data.enTitle;
+      if (zoneDesc) zoneDesc.textContent = currentLang === 'tr' ? data.trDesc : data.enDesc;
+    }
+
+    // =========================================================
+    // DOZ HESAPLAYICI MANTIĞI
+    // =========================================================
+    function syncWeightFromSlider(val) {
+      const input = document.getElementById('catWeight');
+      if (input) input.value = val;
+      calculateDose();
+    }
+
+    function adjustWeight(delta) {
+      const input = document.getElementById('catWeight');
+      if (!input) return;
+      let val = parseFloat(input.value) || 2.3;
+      val = Math.max(0.4, Math.min(15.0, +(val + delta).toFixed(2)));
+      input.value = val;
+      calculateDose();
+    }
+
+    function selectDosageRate(rate, btnEl) {
+      currentRate = rate;
+      document.querySelectorAll('.dose-rate-btn').forEach(btn => {
+        btn.classList.remove('border-2', 'border-[#7A3B4E]', 'bg-[#FBF2F5]');
+        btn.classList.add('border', 'border-[#E5CED4]', 'bg-white');
+      });
+      if (btnEl) {
+        btnEl.classList.remove('border', 'border-[#E5CED4]', 'bg-white');
+        btnEl.classList.add('border-2', 'border-[#7A3B4E]', 'bg-[#FBF2F5]');
+      }
+      calculateDose();
+    }
+
+    function selectFormulation(type, btnEl) {
+      currentFormulation = type;
+      document.querySelectorAll('.form-type-btn').forEach(btn => {
+        btn.classList.remove('border-2', 'border-[#7A3B4E]', 'bg-[#FBF2F5]');
+        btn.classList.add('border', 'border-[#E5CED4]', 'bg-white');
+      });
+      if (btnEl) {
+        btnEl.classList.remove('border', 'border-[#E5CED4]', 'bg-white');
+        btnEl.classList.add('border-2', 'border-[#7A3B4E]', 'bg-[#FBF2F5]');
+      }
+
+      const clinicFormSection = document.getElementById('clinicFormSection');
+      const tabletScaleNotice = document.getElementById('tabletScaleNotice');
+      if (type === 'tab35') {
+        if (clinicFormSection) clinicFormSection.classList.add('hidden');
+        if (tabletScaleNotice) tabletScaleNotice.classList.remove('hidden');
+      } else {
+        if (clinicFormSection) clinicFormSection.classList.remove('hidden');
+        if (tabletScaleNotice) tabletScaleNotice.classList.add('hidden');
+      }
+
+      calculateDose();
+    }
+
+    function getTabletPerDoseByWeight(weight) {
+      const normalized = Math.max(0.01, Math.round(weight * 100) / 100);
+      if (normalized <= 1.5) return 0.5;
+      if (normalized <= 3.0) return 1.0;
+      if (normalized <= 4.5) return 1.5;
+      if (normalized <= 6.0) return 2.0;
+      return Math.ceil(normalized / 1.5) * 0.5;
+    }
+
+    function calculateDose() {
+      const weightInput = document.getElementById('catWeight');
+      const sliderInput = document.getElementById('catWeightSlider');
+      if (!weightInput) return;
+      const weight = Math.max(0.1, parseFloat(weightInput.value) || 0);
+
+      if (sliderInput) {
+        sliderInput.value = Math.min(10, Math.max(0.4, weight));
+      }
+
+      const weightBadge = document.getElementById('weightDisplayBadge');
+      if (weightBadge) weightBadge.textContent = weight.toFixed(2) + ' kg';
+
+      const dict = translations[currentLang];
+      const subHeaderEl = document.querySelector('[data-i18n="resSubHeader"]');
+      const leftTitleEl = document.getElementById('leftMetricTitle');
+      const leftValueEl = document.getElementById('leftMetricValue');
+      const formulaBreakdownEl = document.getElementById('formulaBreakdown');
+      const primaryTitleEl = document.getElementById('primaryUnitTitle');
+      const resultPrimaryCombinedEl = document.getElementById('resultPrimaryCombined');
+      const concNoteEl = document.getElementById('concentrationNote');
+      const weeklyEl = document.getElementById('weeklyResult');
+      const total84El = document.getElementById('total84Result');
+      const protocolTipValEl = document.getElementById('protocolTipVal');
+
+      if (currentFormulation === 'liquid20') {
+        const dailyMg = weight * currentRate;
+        const vialVolumeMl = 7.0;
+        const dailyMl = dailyMg / 20;
+        const weeklyMl = dailyMl * 7;
+        const weeklyVialsExact = weeklyMl / vialVolumeMl;
+        const weeklyVialsCeil = Math.ceil(weeklyVialsExact);
+
+        const total84Ml = dailyMl * 84;
+        const total84Vials = Math.ceil(total84Ml / vialVolumeMl);
+        const remainingMlInLastVial = (total84Vials * vialVolumeMl) - total84Ml;
+
+        if (subHeaderEl) subHeaderEl.textContent = dict.resSubHeader;
+        if (leftTitleEl) leftTitleEl.textContent = dict.dailyMgLabel;
+        if (leftValueEl) leftValueEl.textContent = `${dailyMg.toFixed(1)} mg`;
+        if (formulaBreakdownEl) formulaBreakdownEl.textContent = `${weight.toFixed(2)} kg × ${currentRate} mg/kg`;
+
+        if (primaryTitleEl) primaryTitleEl.textContent = dict.dailyMlLabel;
+        if (resultPrimaryCombinedEl) resultPrimaryCombinedEl.textContent = `${dailyMl.toFixed(2)} cc (${dailyMl.toFixed(2)} ml)`;
+        if (concNoteEl) concNoteEl.textContent = currentLang === 'tr' ? '7 ml / 20 mg/ml Flakon' : '7 ml / 20 mg/ml Vial';
+        if (protocolTipValEl) protocolTipValEl.textContent = dict.protocolTipVal;
+
+        if (currentLang === 'tr') {
+          if (weeklyEl) weeklyEl.textContent = `${weeklyMl.toFixed(2)} cc — ${weeklyVialsExact.toFixed(2)} Flakon (${weeklyVialsCeil} Flakon)`;
+          if (total84El) total84El.textContent = `${total84Vials} Flakon (Son flakonda ${remainingMlInLastVial.toFixed(2)} ml kalır)`;
+        } else {
+          if (weeklyEl) weeklyEl.textContent = `${weeklyMl.toFixed(2)} cc — ${weeklyVialsExact.toFixed(2)} Vials (${weeklyVialsCeil} Vial${weeklyVialsCeil > 1 ? 's' : ''})`;
+          if (total84El) total84El.textContent = `${total84Vials} Vials (${remainingMlInLastVial.toFixed(2)} ml left in last vial)`;
+        }
+      } else {
+        const tabStrength = 35;
+        const boxSize = 45;
+        const perDoseTabs = getTabletPerDoseByWeight(weight);
+        const dailyTabs = perDoseTabs * 2;
+        const perDoseMg = perDoseTabs * tabStrength;
+        const dailyMg = dailyTabs * tabStrength;
+
+        const weeklyTabs = dailyTabs * 7;
+        const total84Tabs = dailyTabs * 84;
+        const totalBoxes = Math.ceil(total84Tabs / boxSize);
+        const remainingTabsInLastBox = (totalBoxes * boxSize) - total84Tabs;
+
+        const activeTierIndex = weight <= 1.5 ? 1 : weight <= 3.0 ? 2 : weight <= 4.5 ? 3 : weight <= 6.0 ? 4 : 0;
+        for (let t = 1; t <= 4; t++) {
+          const boxEl = document.getElementById('tier-box-' + t);
+          if (boxEl) {
+            if (t === activeTierIndex) {
+              boxEl.style.backgroundColor = '#5C2C3B';
+              boxEl.style.color = '#FFFFFF';
+              boxEl.className = 'p-2 rounded-xl bg-[#5C2C3B] text-white border border-[#5C2C3B] font-semibold shadow-sm';
+              boxEl.querySelector('span').className = 'text-[#F3DCE2] font-bold';
+            } else {
+              boxEl.style.backgroundColor = '#FFFFFF';
+              boxEl.style.color = '#2B1A20';
+              boxEl.className = 'p-2 rounded-xl bg-white border border-[#E5CED4] font-semibold text-[#2B1A20]';
+              boxEl.querySelector('span').className = 'text-[#7A3B4E] font-bold';
+            }
+          }
+        }
+
+        const formatTabNum = (n) => Number.isInteger(n) ? n.toString() : n.toFixed(1);
+
+        if (subHeaderEl) subHeaderEl.textContent = dict.resSubHeaderTablet;
+        if (leftTitleEl) leftTitleEl.textContent = dict.singleDoseTabLabel;
+        if (leftValueEl) leftValueEl.textContent = currentLang === 'tr'
+          ? `${formatTabNum(perDoseTabs)} Tablet`
+          : `${formatTabNum(perDoseTabs)} Tab${perDoseTabs > 1 ? 's' : ''}`;
+        if (formulaBreakdownEl) formulaBreakdownEl.textContent = currentLang === 'tr'
+          ? `${perDoseMg.toFixed(1)} mg / 12 saatte 1`
+          : `${perDoseMg.toFixed(1)} mg / every 12h`;
+
+        if (primaryTitleEl) primaryTitleEl.textContent = dict.dailyTabLabel;
+        if (resultPrimaryCombinedEl) resultPrimaryCombinedEl.textContent = currentLang === 'tr'
+          ? `${formatTabNum(dailyTabs)} Tablet`
+          : `${formatTabNum(dailyTabs)} Tab${dailyTabs > 1 ? 's' : ''}`;
+        if (concNoteEl) concNoteEl.textContent = currentLang === 'tr'
+          ? `Toplam ${dailyMg.toFixed(0)} mg / gün (35 mg)`
+          : `Total ${dailyMg.toFixed(0)} mg / day (35 mg)`;
+        if (protocolTipValEl) protocolTipValEl.textContent = dict.protocolTipValTablet;
+
+        if (currentLang === 'tr') {
+          if (weeklyEl) weeklyEl.textContent = `${formatTabNum(weeklyTabs)} Tablet (${(weeklyTabs * tabStrength).toFixed(0)} mg)`;
+          if (total84El) total84El.textContent = remainingTabsInLastBox === 0
+            ? `${totalBoxes} Kutu / ${formatTabNum(total84Tabs)} Tablet (Tam kutu, 0 tablet kalır)`
+            : `${totalBoxes} Kutu / ${formatTabNum(total84Tabs)} Tablet (Son kutuda ${formatTabNum(remainingTabsInLastBox)} tablet kalır)`;
+        } else {
+          if (weeklyEl) weeklyEl.textContent = `${formatTabNum(weeklyTabs)} Tablets (${(weeklyTabs * tabStrength).toFixed(0)} mg)`;
+          if (total84El) total84El.textContent = remainingTabsInLastBox === 0
+            ? `${totalBoxes} Box${totalBoxes > 1 ? 'es' : ''} / ${formatTabNum(total84Tabs)} Tabs (Exact box, 0 left)`
+            : `${totalBoxes} Box${totalBoxes > 1 ? 'es' : ''} / ${formatTabNum(total84Tabs)} Tabs (${formatTabNum(remainingTabsInLastBox)} tabs left)`;
+        }
+      }
+    }
+
+    function drawRoundRect(ctx, x, y, w, h, r, fillStyle, strokeStyle, lineWidth = 1.5) {
+      ctx.beginPath();
+      ctx.moveTo(x + r, y);
+      ctx.arcTo(x + w, y, x + w, y + h, r);
+      ctx.arcTo(x + w, y + h, x, y + h, r);
+      ctx.arcTo(x, y + h, x, y, r);
+      ctx.arcTo(x, y, x + w, y, r);
+      ctx.closePath();
+      if (fillStyle) {
+        ctx.fillStyle = fillStyle;
+        ctx.fill();
+      }
+      if (strokeStyle) {
+        ctx.lineWidth = lineWidth;
+        ctx.strokeStyle = strokeStyle;
+        ctx.stroke();
+      }
+    }
+
+    function drawWrappedText(ctx, text, x, y, maxWidth, lineHeight) {
+      const words = String(text).split(' ');
+      let line = '';
+      let currentY = y;
+      let lineCount = 1;
+
+      for (let i = 0; i < words.length; i++) {
+        const testLine = line ? line + ' ' + words[i] : words[i];
+        const metrics = ctx.measureText(testLine);
+        if (metrics.width > maxWidth && line) {
+          ctx.fillText(line, x, currentY);
+          line = words[i];
+          currentY += lineHeight;
+          lineCount++;
+        } else {
+          line = testLine;
+        }
+      }
+      if (line) {
+        ctx.fillText(line, x, currentY);
+      }
+      return lineCount;
+    }
+
+    async function downloadAndShareCard() {
+      const weight = parseFloat(document.getElementById('catWeight').value) || 2.3;
+      const weeklyText = document.getElementById('weeklyResult').textContent;
+      const total84Text = document.getElementById('total84Result').textContent;
+      const intervalRuleText = document.getElementById('protocolTipVal').textContent;
+      const singleOrMgLabel = document.getElementById('leftMetricTitle').textContent;
+      const singleOrMgVal = document.getElementById('leftMetricValue').textContent;
+      const breakdownText = document.getElementById('formulaBreakdown').textContent;
+      const dailyPrimaryLabel = document.getElementById('primaryUnitTitle').textContent;
+      const dailyPrimaryVal = document.getElementById('resultPrimaryCombined').textContent;
+      const concNote = document.getElementById('concentrationNote').textContent;
+      const freqSubHeader = document.querySelector('[data-i18n="resSubHeader"]').textContent;
+
+      const formName = currentFormulation === 'liquid20'
+        ? (currentLang === 'tr'
+            ? (currentRate === 8 ? 'Islak Form (8 mg/kg)' : currentRate === 10 ? 'Kuru Form (10 mg/kg)' : 'Nörolojik / Oküler (12 mg/kg)')
+            : (currentRate === 8 ? 'Wet Form (8 mg/kg)' : currentRate === 10 ? 'Dry Form (10 mg/kg)' : 'Neuro / Ocular (12 mg/kg)'))
+        : (currentLang === 'tr'
+            ? 'Oral Tablet (12 Saatte 1)'
+            : 'Oral Tablet (Every 12h)');
+
+      const formulationTitle = currentFormulation === 'liquid20' ? '20 mg/ml (7 ml) Flakon' : '35 mg (45 Tablet)';
+      const fileName = 'SHIRA-Doz-Karti.png';
+
+      try {
+        if (document.fonts && document.fonts.ready) {
+          await document.fonts.ready;
+        }
+
+        const W = 1080;
+        const H = 1350;
+        const canvas = document.createElement('canvas');
+        canvas.width = W;
+        canvas.height = H;
+        const ctx = canvas.getContext('2d');
+
+        // Dış Gül Kuvarsı & Mürdüm Çerçeve
+        const outerGrad = ctx.createLinearGradient(0, 0, W, H);
+        outerGrad.addColorStop(0, '#B86B7D');
+        outerGrad.addColorStop(0.5, '#7A3B4E');
+        outerGrad.addColorStop(1, '#2B1A20');
+        ctx.fillStyle = outerGrad;
+        ctx.fillRect(0, 0, W, H);
+
+        // İç Şampanya İpeği & Gül Kuvarsı Ana Kart
+        const margin = 28;
+        const cardX = margin;
+        const cardY = margin;
+        const cardW = W - margin * 2;
+        const cardH = H - margin * 2;
+
+        const pearlGrad = ctx.createLinearGradient(cardX, cardY, cardX + cardW, cardY + cardH);
+        pearlGrad.addColorStop(0, '#FFFFFF');
+        pearlGrad.addColorStop(0.55, '#FCF9FA');
+        pearlGrad.addColorStop(1, '#FBF2F5');
+        drawRoundRect(ctx, cardX, cardY, cardW, cardH, 42, pearlGrad, 'rgba(255, 255, 255, 0.92)', 2);
+
+        const padX = cardX + 54;
+        const innerW = cardW - 108;
+
+        // Üst Başlık: SHIRA FIP SUPPLEMENT Amblemi & Tarih
+        const headerY = cardY + 54;
+
+        ctx.save();
+        const cx = padX + 34;
+        const cy = headerY + 34;
+        const R = 33;
+        const innerR = R * 0.65;
+
+        const outerDiscGrad = ctx.createRadialGradient(cx, cy - 3, 2, cx, cy, R);
+        outerDiscGrad.addColorStop(0, '#A85B6E');
+        outerDiscGrad.addColorStop(0.55, '#7A3B4E');
+        outerDiscGrad.addColorStop(1, '#4A2230');
+        ctx.beginPath();
+        ctx.arc(cx, cy, R, 0, Math.PI * 2);
+        ctx.fillStyle = outerDiscGrad;
+        ctx.fill();
+        ctx.lineWidth = 1.4;
+        ctx.strokeStyle = '#D9A7B4';
+        ctx.stroke();
+
+        ctx.save();
+        ctx.beginPath();
+        ctx.arc(cx, cy, R - 0.8, 0, Math.PI * 2);
+        ctx.arc(cx, cy, innerR, 0, Math.PI * 2, true);
+        ctx.clip();
+
+        ctx.strokeStyle = 'rgba(251, 242, 245, 0.52)';
+        ctx.lineWidth = 0.45;
+        ctx.beginPath();
+        ctx.arc(cx, cy, R * 0.91, 0, Math.PI * 2);
+        ctx.stroke();
+
+        for (let a = 0; a < 12; a++) {
+          const ang1 = (a * Math.PI) / 6;
+          const x1 = cx + Math.cos(ang1) * (R - 1);
+          const y1 = cy + Math.sin(ang1) * (R - 1);
+          for (let b = a + 2; b < 12; b += 2) {
+            const ang2 = (b * Math.PI) / 6;
+            const x2 = cx + Math.cos(ang2) * (R - 1);
+            const y2 = cy + Math.sin(ang2) * (R - 1);
+            ctx.beginPath();
+            ctx.moveTo(x1, y1);
+            ctx.lineTo(x2, y2);
+            ctx.stroke();
+          }
+        }
+        ctx.restore();
+
+        const innerDiscGrad = ctx.createRadialGradient(cx, cy - 2, 1, cx, cy, innerR);
+        innerDiscGrad.addColorStop(0, '#C4788A');
+        innerDiscGrad.addColorStop(0.6, '#8A465A');
+        innerDiscGrad.addColorStop(1, '#582938');
+        ctx.beginPath();
+        ctx.arc(cx, cy, innerR, 0, Math.PI * 2);
+        ctx.fillStyle = innerDiscGrad;
+        ctx.fill();
+        ctx.lineWidth = 1.0;
+        ctx.strokeStyle = 'rgba(251, 242, 245, 0.94)';
+        ctx.stroke();
+
+        ctx.beginPath();
+        ctx.arc(cx, cy, innerR * 0.84, 0, Math.PI * 2);
+        ctx.lineWidth = 0.5;
+        ctx.strokeStyle = 'rgba(251, 242, 245, 0.55)';
+        ctx.stroke();
+
+        const step = innerR * 0.41;
+        const nodes = [{ x: cx, y: cy }];
+        for (let k = 0; k < 6; k++) {
+          const ang = -Math.PI / 2 + (k * Math.PI) / 3;
+          nodes.push({ x: cx + Math.cos(ang) * step, y: cy + Math.sin(ang) * step });
+        }
+        for (let k = 0; k < 6; k++) {
+          const ang = -Math.PI / 2 + (k * Math.PI) / 3;
+          nodes.push({ x: cx + Math.cos(ang) * (step * 2), y: cy + Math.sin(ang) * (step * 2) });
+        }
+
+        ctx.strokeStyle = 'rgba(255, 255, 255, 0.92)';
+        ctx.lineWidth = 0.65;
+        for (let i = 0; i < nodes.length; i++) {
+          for (let j = i + 1; j < nodes.length; j++) {
+            ctx.beginPath();
+            ctx.moveTo(nodes[i].x, nodes[i].y);
+            ctx.lineTo(nodes[j].x, nodes[j].y);
+            ctx.stroke();
+          }
+        }
+
+        const sphereR = step * 0.5;
+        nodes.forEach(pt => {
+          const sGrad = ctx.createRadialGradient(
+            pt.x - sphereR * 0.3,
+            pt.y - sphereR * 0.3,
+            0.3,
+            pt.x,
+            pt.y,
+            sphereR
+          );
+          sGrad.addColorStop(0, 'rgba(255, 255, 255, 0.9)');
+          sGrad.addColorStop(0.45, 'rgba(251, 242, 245, 0.42)');
+          sGrad.addColorStop(0.85, 'rgba(243, 220, 226, 0.55)');
+          sGrad.addColorStop(1, 'rgba(255, 255, 255, 0.94)');
+
+          ctx.beginPath();
+          ctx.arc(pt.x, pt.y, sphereR, 0, Math.PI * 2);
+          ctx.fillStyle = sGrad;
+          ctx.fill();
+          ctx.lineWidth = 0.65;
+          ctx.strokeStyle = 'rgba(251, 242, 245, 0.95)';
+          ctx.stroke();
+
+          ctx.beginPath();
+          ctx.arc(pt.x, pt.y, 1.15, 0, Math.PI * 2);
+          ctx.fillStyle = '#FFFFFF';
+          ctx.fill();
+        });
+        ctx.restore();
+
+        ctx.fillStyle = '#2B1A20';
+        ctx.font = '700 36px "Playfair Display", Georgia, serif';
+        ctx.fillText('SHIRA', padX + 78, headerY + 36);
+
+        drawRoundRect(ctx, padX + 208, headerY + 10, 156, 28, 14, '#FBF2F5', '#D4B3BD', 1.5);
+        ctx.fillStyle = '#5C2C3B';
+        ctx.font = '700 12.5px "Inter", sans-serif';
+        ctx.textAlign = 'center';
+        ctx.fillText('FIP SUPPLEMENT', padX + 286, headerY + 28);
+        ctx.textAlign = 'left';
+
+        ctx.fillStyle = '#5C3D49';
+        ctx.font = '600 19px "Inter", sans-serif';
+        ctx.fillText(currentLang === 'tr' ? 'Kişiselleştirilmiş Doz Planı' : 'Personalized Dose Plan', padX + 78, headerY + 63);
+
+        const todayStr = new Date().toLocaleDateString(currentLang === 'tr' ? 'tr-TR' : 'en-US');
+        const dateText = (currentLang === 'tr' ? 'Tarih: ' : 'Date: ') + todayStr;
+        drawRoundRect(ctx, cardX + cardW - 54 - 196, headerY + 10, 196, 44, 22, '#EFE8E4', '#E5CED4', 1.5);
+        ctx.fillStyle = '#5C2C3B';
+        ctx.font = '600 16px "Inter", sans-serif';
+        ctx.textAlign = 'center';
+        ctx.fillText(dateText, cardX + cardW - 54 - 98, headerY + 38);
+        ctx.textAlign = 'left';
+
+        // Üst Şampanya İpeği Hatırlatma Şeridi
+        const bannerY = headerY + 96;
+        const bannerH = 82;
+        drawRoundRect(ctx, padX, bannerY, innerW, bannerH, 22, '#EFE8E4', '#E5CED4', 1.6);
+
+        drawRoundRect(ctx, padX + 20, bannerY + 21, 40, 40, 20, '#5C2C3B', null);
+        ctx.fillStyle = '#FFFFFF';
+        ctx.font = '700 20px "Inter", sans-serif';
+        ctx.textAlign = 'center';
+        ctx.fillText('!', padX + 40, bannerY + 48);
+        ctx.textAlign = 'left';
+
+        ctx.fillStyle = '#2B1A20';
+        ctx.font = '600 17px "Inter", sans-serif';
+        drawWrappedText(
+          ctx,
+          currentLang === 'tr'
+            ? 'Not: Kediniz kilo aldıkça haftalık tartım ile doz miktarı yeniden hesaplanmalıdır.'
+            : 'Note: Recalculate dosage weekly as your cat gains weight.',
+          padX + 76,
+          bannerY + 35,
+          innerW - 96,
+          24
+        );
+
+        // Seçili Parametreler Özeti
+        const paramY = bannerY + bannerH + 26;
+        const paramH = 192;
+        drawRoundRect(ctx, padX, paramY, innerW, paramH, 26, '#FFFFFF', '#E5CED4', 1.8);
+
+        const cellW = innerW / 2;
+        const cellH = paramH / 2;
+
+        ctx.strokeStyle = '#F2E5E9';
+        ctx.lineWidth = 1.5;
+        ctx.beginPath();
+        ctx.moveTo(padX + cellW, paramY + 18);
+        ctx.lineTo(padX + cellW, paramY + paramH - 18);
+        ctx.moveTo(padX + 22, paramY + cellH);
+        ctx.lineTo(padX + innerW - 22, paramY + cellH);
+        ctx.stroke();
+
+        const params = [
+          {
+            x: padX + 26,
+            y: paramY + 36,
+            label: currentLang === 'tr' ? 'GÜNCEL AĞIRLIK' : 'CURRENT WEIGHT',
+            val: `${weight.toFixed(2)} kg`,
+            color: '#2B1A20'
+          },
+          {
+            x: padX + cellW + 26,
+            y: paramY + 36,
+            label: currentLang === 'tr' ? 'KLİNİK FORM' : 'CLINICAL FORM',
+            val: formName,
+            color: '#7A3B4E'
+          },
+          {
+            x: padX + 26,
+            y: paramY + cellH + 36,
+            label: currentLang === 'tr' ? 'SHIRA FORMÜLASYONU' : 'SHIRA FORMULATION',
+            val: formulationTitle,
+            color: '#5C2C3B'
+          },
+          {
+            x: padX + cellW + 26,
+            y: paramY + cellH + 36,
+            label: currentLang === 'tr' ? 'UYGULAMA SIKLIĞI' : 'SCHEDULE',
+            val: freqSubHeader,
+            color: '#2B1A20'
+          }
+        ];
+
+        params.forEach(p => {
+          ctx.fillStyle = '#7B5A66';
+          ctx.font = '700 13px "Inter", sans-serif';
+          ctx.fillText(p.label, p.x, p.y);
+
+          ctx.fillStyle = p.color;
+          ctx.font = '700 22px "Inter", sans-serif';
+          drawWrappedText(ctx, p.val, p.x, p.y + 34, cellW - 44, 26);
+        });
+
+        // Yan Yana İki Şampanya İpeği & Gül Kuvarsı Doz Vurgu Kutusu
+        const heroBoxY = paramY + paramH + 26;
+        const heroBoxGap = 22;
+        const heroBoxW = (innerW - heroBoxGap) / 2;
+        const heroBoxH = 226;
+
+        const leftBoxGrad = ctx.createLinearGradient(padX, heroBoxY, padX + heroBoxW, heroBoxY + heroBoxH);
+        leftBoxGrad.addColorStop(0, '#FCF9FA');
+        leftBoxGrad.addColorStop(1, '#EFE8E4');
+        drawRoundRect(ctx, padX, heroBoxY, heroBoxW, heroBoxH, 28, leftBoxGrad, '#C7A5B0', 2);
+
+        ctx.fillStyle = '#7A3B4E';
+        ctx.font = '700 16px "Inter", sans-serif';
+        drawWrappedText(ctx, singleOrMgLabel.toUpperCase(), padX + 28, heroBoxY + 42, heroBoxW - 56, 22);
+
+        ctx.fillStyle = '#2B1A20';
+        ctx.font = '700 48px "Inter", sans-serif';
+        ctx.fillText(singleOrMgVal, padX + 28, heroBoxY + 126);
+
+        ctx.fillStyle = '#5C3D49';
+        ctx.font = '600 17px "Inter", sans-serif';
+        drawWrappedText(ctx, breakdownText, padX + 28, heroBoxY + 174, heroBoxW - 56, 24);
+
+        const rightBoxX = padX + heroBoxW + heroBoxGap;
+        const rightBoxGrad = ctx.createLinearGradient(rightBoxX, heroBoxY, rightBoxX + heroBoxW, heroBoxY + heroBoxH);
+        rightBoxGrad.addColorStop(0, '#FBF2F5');
+        rightBoxGrad.addColorStop(1, '#F3DCE2');
+        drawRoundRect(ctx, rightBoxX, heroBoxY, heroBoxW, heroBoxH, 28, rightBoxGrad, '#B86B7D', 2);
+
+        ctx.fillStyle = '#5C2C3B';
+        ctx.font = '700 16px "Inter", sans-serif';
+        drawWrappedText(ctx, dailyPrimaryLabel.toUpperCase(), rightBoxX + 28, heroBoxY + 42, heroBoxW - 56, 22);
+
+        ctx.fillStyle = '#2B1A20';
+        ctx.font = '700 38px "Inter", sans-serif';
+        drawWrappedText(ctx, dailyPrimaryVal, rightBoxX + 28, heroBoxY + 120, heroBoxW - 56, 44);
+
+        ctx.fillStyle = '#5C3D49';
+        ctx.font = '600 17px "Inter", sans-serif';
+        drawWrappedText(ctx, concNote, rightBoxX + 28, heroBoxY + 178, heroBoxW - 56, 24);
+
+        // Alt Yapılandırılmış Özet Kartı
+        const summaryY = heroBoxY + heroBoxH + 26;
+        const summaryH = 382;
+        drawRoundRect(ctx, padX, summaryY, innerW, summaryH, 28, '#FFFFFF', '#E5CED4', 1.8);
+
+        const rows = [
+          {
+            label: currentLang === 'tr' ? '7 Günlük (Haftalık) İhtiyaç' : '7-Day (Weekly) Requirement',
+            value: weeklyText,
+            valColor: '#2B1A20'
+          },
+          {
+            label: currentLang === 'tr' ? '84 Günlük Toplam İhtiyaç' : '84-Day Total Requirement',
+            value: total84Text,
+            valColor: '#5C2C3B'
+          },
+          {
+            label: currentLang === 'tr' ? 'Uygulama Saati Kuralı' : 'Administration Timing Rule',
+            value: intervalRuleText,
+            valColor: '#7A3B4E'
+          }
+        ];
+
+        let rowY = summaryY + 46;
+        rows.forEach((row, idx) => {
+          ctx.fillStyle = '#7B5A66';
+          ctx.font = '600 17px "Inter", sans-serif';
+          ctx.fillText(row.label, padX + 32, rowY);
+
+          ctx.fillStyle = row.valColor;
+          ctx.font = '700 22px "Inter", sans-serif';
+          drawWrappedText(ctx, row.value, padX + 32, rowY + 36, innerW - 64, 28);
+
+          if (idx < rows.length - 1) {
+            ctx.strokeStyle = '#F2E5E9';
+            ctx.lineWidth = 1.6;
+            ctx.beginPath();
+            ctx.moveTo(padX + 32, rowY + 86);
+            ctx.lineTo(padX + innerW - 32, rowY + 86);
+            ctx.stroke();
+          }
+
+          rowY += 120;
+        });
+
+        // Alt Bilgi: shirafip.com
+        const footerY = cardY + cardH - 86;
+        ctx.strokeStyle = '#E5CED4';
+        ctx.lineWidth = 1.6;
+        ctx.beginPath();
+        ctx.moveTo(padX + 120, footerY);
+        ctx.lineTo(padX + innerW - 120, footerY);
+        ctx.stroke();
+
+        ctx.textAlign = 'center';
+        ctx.fillStyle = '#5C2C3B';
+        ctx.font = '700 26px "Inter", sans-serif';
+        ctx.fillText('shirafip.com', W / 2, footerY + 46);
+        ctx.textAlign = 'left';
+
+        const pngBlob = await new Promise((resolve) => canvas.toBlob(resolve, 'image/png', 1.0));
+        if (!pngBlob) {
+          throw new Error('PNG oluşturulamadı');
+        }
+
+        const pngFile = new File([pngBlob], fileName, { type: 'image/png' });
+
+        if (navigator.canShare && navigator.canShare({ files: [pngFile] })) {
+          try {
+            await navigator.share({
+              files: [pngFile],
+              title: currentLang === 'tr' ? 'SHIRA Doz Planı' : 'SHIRA Dose Plan'
+            });
+            return;
+          } catch (shareErr) {
+            if (shareErr && shareErr.name === 'AbortError') {
+              return;
+            }
+          }
+        }
+
+        const downloadUrl = URL.createObjectURL(pngBlob);
+        const link = document.createElement('a');
+        link.href = downloadUrl;
+        link.download = fileName;
+        document.body.appendChild(link);
+        link.click();
+        document.body.removeChild(link);
+        setTimeout(() => URL.revokeObjectURL(downloadUrl), 4000);
+
+        showToast(currentLang === 'tr'
+          ? 'SHIRA-Doz-Karti.png oluşturuldu ve indirildi; galeri veya WhatsApp üzerinden paylaşabilirsiniz.'
+          : 'SHIRA-Doz-Karti.png created and downloaded; ready to share.');
+      } catch (err) {
+        console.error('PNG kart oluşturma hatası:', err);
+        showToast(currentLang === 'tr'
+          ? 'Kart oluşturulurken bir hata oluştu, lütfen tekrar deneyin.'
+          : 'Could not create image card, please try again.');
+      }
+    }
+
+    // =========================================================
+    // HIZLI İLETİŞİM FORMU -> WHATSAPP (@shirafip) YÖNLENDİRME
+    // =========================================================
+    function buildWaInquiryUrl() {
+      const ownerName = (document.getElementById('inqOwnerName')?.value || '').trim();
+      const phone = (document.getElementById('inqPhone')?.value || '').trim();
+      const catName = (document.getElementById('inqCatName')?.value || '').trim();
+      const city = (document.getElementById('inqCity')?.value || '').trim();
+      const weight = (document.getElementById('inqWeight')?.value || '').trim();
+      const type = document.getElementById('inqType')?.value || 'Islak FIP';
+      const notes = (document.getElementById('inqNotes')?.value || '').trim();
+
+      const msg =
+        `Ad Soyad: ${ownerName}\n` +
+        `Telefon: ${phone}\n` +
+        `Kedi Adı: ${catName}\n` +
+        `Şehir: ${city}\n` +
+        `Güncel Kilo: ${weight}\n` +
+        `Teşhis / Şüphe Tipi: ${type}` +
+        `${notes ? `\nKısa Not: ${notes}` : ''}`;
+
+      return `https://wa.me/905438211506?text=${encodeURIComponent(msg)}`;
+    }
+
+    function updateWaFormHref() {
+      const anchor = document.getElementById('waSubmitAnchor');
+      if (anchor) {
+        anchor.setAttribute('href', buildWaInquiryUrl());
+      }
+    }
+
+    function handleWaAnchorClick(e) {
+      const form = e.target.closest('form');
+      if (form && !form.checkValidity()) {
+        e.preventDefault();
+        form.reportValidity();
+        return false;
+      }
+      updateWaFormHref();
+      return true;
+    }
+
+    function submitQuickInquiry(e) {
+      if (e) e.preventDefault();
+      updateWaFormHref();
+      const anchor = document.getElementById('waSubmitAnchor');
+      if (anchor) anchor.click();
+    }
+
+    function showToast(message) {
+      const toast = document.getElementById('toastBox');
+      if (!toast) return;
+      toast.textContent = message;
+      toast.classList.remove('hidden');
+      clearTimeout(window._toastTimer);
+      window._toastTimer = setTimeout(() => {
+        toast.classList.add('hidden');
+      }, 2800);
+    }
+
+    // Sayfa yüklendiğinde tüm bileşenleri güvenli şekilde başlat
+    document.addEventListener('DOMContentLoaded', () => {
+      calculateDose();
+      selectZone(1);
+      updateWaFormHref();
+    });
+  </script>
+</body>
+</html>
